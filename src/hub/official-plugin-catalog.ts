@@ -4,6 +4,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import type { PluginManifest } from "../client-protocol/plugins.js";
 import {
+  DEFAULT_OFFICIAL_PLUGIN_CATALOG_PUBLIC_KEY,
   DEFAULT_OFFICIAL_PLUGIN_CATALOG_SIGNATURE_URL,
   DEFAULT_OFFICIAL_PLUGIN_CATALOG_URL,
   OFFICIAL_PLUGIN_CATALOG_SCHEMA_VERSION,
@@ -383,7 +384,7 @@ export class OfficialPluginCatalogService {
       const fromPackaged = await readUpdateConfigPubkey(packagedConfig);
       if (fromPackaged) return fromPackaged;
     }
-    return undefined;
+    return DEFAULT_OFFICIAL_PLUGIN_CATALOG_PUBLIC_KEY;
   }
 
   private verifyCatalogPayload(rawJson: Buffer, signatureText: string, publicKey: string): {

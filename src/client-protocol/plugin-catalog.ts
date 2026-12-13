@@ -18,6 +18,15 @@ export const OFFICIAL_PLUGIN_CATALOG_TRUSTED_CONTEXT = "catalog:official-v1" as 
 export const DEFAULT_OFFICIAL_PLUGIN_CATALOG_URL = `https://github.com/${OFFICIAL_PLUGIN_REPOSITORY}/releases/download/${OFFICIAL_PLUGIN_CATALOG_TAG}/${OFFICIAL_PLUGIN_CATALOG_ASSET_NAME}`;
 export const DEFAULT_OFFICIAL_PLUGIN_CATALOG_SIGNATURE_URL = `https://github.com/${OFFICIAL_PLUGIN_REPOSITORY}/releases/download/${OFFICIAL_PLUGIN_CATALOG_TAG}/${OFFICIAL_PLUGIN_CATALOG_SIGNATURE_ASSET_NAME}`;
 
+/** Minisign public key of the `official-catalog-v1` channel (key id `929740478CF17CFA`).
+ * Hosts fall back to this key when neither `TAROBOT_UPDATE_PUBLIC_KEY` nor the packaged
+ * `update-config.json` supplies one. The matching private key stays offline and is never
+ * committed: rotating it requires a build that pins the new key and the re-signed catalog. */
+export const DEFAULT_OFFICIAL_PLUGIN_CATALOG_PUBLIC_KEY = [
+  "untrusted comment: minisign public key 929740478CF17CFA",
+  "RWSSl0BHjPF8+ndEsePPHXyBpGtKWn4k5cqQ+rijowXOEh4l4YRwR3u7",
+].join("\n");
+
 export const strictSemverSchema = z.string().trim().regex(
   /^(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)$/,
   "expected_stable_semver",

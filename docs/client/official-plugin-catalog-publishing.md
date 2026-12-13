@@ -95,7 +95,7 @@ All catalog and plugin download URLs are restricted by the Host to `https://gith
 
 ## 3. Signing Key Reuse & Trusted Comment Binding
 
-The catalog reuses the existing **TaroBird desktop update minisign key** (the same key resolved from `TAROBOT_UPDATE_PUBLIC_KEY` or packaged `resources/native/update-config.json` `plugins.updater.pubkey`). No second trust root is introduced.
+Hosts trust the catalog through the minisign key resolved from `TAROBOT_UPDATE_PUBLIC_KEY` or the packaged `resources/native/update-config.json` `plugins.updater.pubkey`. When neither supplies a key, the built-in `DEFAULT_OFFICIAL_PLUGIN_CATALOG_PUBLIC_KEY` in `src/client-protocol/plugin-catalog.ts` applies (key id `929740478CF17CFA`). Keep the desktop update key and the catalog key identical so one offline secret protects both, and never commit a private key or sign inside unreviewed automation. Rotating the key means generating a new pair, pinning its public key in that constant (and as the installer signing key for future releases), re-signing the catalog, publishing it with a higher `catalogVersion`, and shipping a build that trusts the new key.
 
 To prevent cross-artifact signature replay between desktop installers and plugin catalogs, `official-catalog.v1.json.sig` **must** bind these exact tab-separated fields inside the minisign `trusted comment`:
 
