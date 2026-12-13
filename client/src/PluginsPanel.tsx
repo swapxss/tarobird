@@ -73,6 +73,14 @@ export {
 /** The plugin's own monochrome glyph; shared with the conversation header's plugin entry. */
 export function PluginGlyph({ icon, fallbackIcon, size = 18 }: { icon?: string; fallbackIcon?: string; size?: number }) {
   switch (displayPluginIcon(icon, fallbackIcon)) {
+    case "gamepad": return (
+      <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+        <circle cx="7" cy="5.5" r="3.5"/>
+        <path d="m8 9 1.5 6M6 15h6m2-4h1m3-2h1"/>
+        <path d="M5 13 2 17v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2l-2-4h-4"/>
+      </svg>
+    );
     case "canvas": return <LayoutGrid size={size} aria-hidden="true"/>;
     case "notes": return <NotebookPen size={size} aria-hidden="true"/>;
     case "clock": return <Clock size={size} aria-hidden="true"/>;
@@ -1076,6 +1084,7 @@ export function PluginsView({
           <button type="button" className="icon-button" aria-label={t("取消")} onClick={closeReview}><X size={16}/></button>
         </header>
         <p className="muted">
+          {reviewIsUpdate && platform === "desktop" && <>{t("此插件在所有对话中的面板都会重新加载，请先保存进度。")} </>}
           {reviewTarget.kind === "local-dev"
             ? t("安装前会校验本地入口文件的 SHA-256（{0}…）。本地开发插件不由 TaroBird 签名，运行在独立 opaque-origin iframe 沙箱中，无法读取 App 令牌或调用主机 API；启动脚本会禁用 WebRTC 构造器并用 CSP 限制常规网络请求（非系统级防火墙）。请仅加载你信任的本地目录。", reviewManifest.artifact.sha256.slice(0, 12))
             : t("安装前会校验构建产物的 大小和 SHA-256（{0}…）。插件运行在独立 opaque-origin iframe 沙箱中，无法读取 App 令牌或调用主机 API；启动脚本会禁用 WebRTC 构造器并用 CSP 限制常规网络请求（非系统级防火墙）。",
