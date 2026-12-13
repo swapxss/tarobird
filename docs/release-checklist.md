@@ -39,16 +39,15 @@ before owner acceptance.
 1. **Owner trial.** Freeze the scoped source with manifest status `rc`, build and
    verify packages, then deliver them for owner use or retain a GitHub draft.
    Do not activate a local installation without authorization. Record the tested
-   candidate, platform/build counters and artifact hashes. Use TestFlight for
-   iOS and a Google Play test track for the AAB; upload/processing is not a
+   candidate, platform/build counters and artifact hashes. Upload/processing is not
    production rollout or evidence of a successful device test.
 2. **Public RC, under the release request.** A preparation-only or owner-only
    trial request does not authorize public downloads. Otherwise keep all platforms
    on one canonical download page, with English RC notes and honest availability. Set
    `prerelease: true` and `make_latest: false` on that page **and every platform
    compatibility release**. Stable updater manifests must not be published
-   through a stable release for this candidate. Existing Mac/Windows/Android
-   GitHub readers filter draft/prerelease entries; verify the release metadata
+   through a stable release for this candidate. Existing Windows GitHub readers
+   filter draft/prerelease entries; verify the release metadata
    and old stable download links. RCs in a public repository are public downloads,
    not private tests. Leave the official homepage's main downloads on stable.
 3. **Stable promotion, after owner confirmation.** Record the owner's explicit
@@ -449,12 +448,9 @@ stable release; draft/RC work keeps its primary downloads on the current stable
 version. Include actual per-platform availability and deployed download-link
 verification; follow [official homepage and release updates](../AGENTS.md#official-homepage-and-release-updates).
 
-For iOS, follow [the iOS build and TestFlight guide](client/ios-build.md). Run the
-release-plan tests and ad-hoc-signed Simulator build before a distribution archive/export.
-Verify the final IPA (including the share extension), record its digest, and
-confirm Apple's processing result. Simulator build success is not physical
-iPhone or APNs acceptance; record those separately. Never upload signing keys,
-provisioning profiles, account details or local signing logs to the repository.
+This repository ships the Windows x64 installer only; there is no iOS, Android or
+macOS release step. Keep signing keys, account details and local signing logs out
+of the repository.
 
 For desktop renderer changes, verify the final package's `resources/app.asar`
 (on Mac, `Contents/Resources/app.asar`). The Host's `host/client/dist` is a
