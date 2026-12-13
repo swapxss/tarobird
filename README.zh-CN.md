@@ -10,9 +10,6 @@
 
 <p align="center">
   <a href="https://github.com/swapxss/tarobird/releases/latest"><b>下载</b></a> &nbsp;·&nbsp;
-  <a href="https://apps.apple.com/app/tarobird/id6828071641"><b>iOS App Store 正式版</b></a> &nbsp;·&nbsp;
-  <a href="https://play.google.com/store/apps/details?id=com.tarobot.client"><b>Android · Google Play</b></a> &nbsp;·&nbsp;
-  <a href="https://testflight.apple.com/join/ByFWEfFW"><b>iOS TestFlight 公测</b></a> &nbsp;·&nbsp;
   <a href="docs/client/web-client.zh-CN.md"><b>浏览器网页版</b></a> &nbsp;·&nbsp;
   <a href="#快速开始"><b>快速开始</b></a> &nbsp;·&nbsp;
   <a href="#whats-new">最近更新</a> &nbsp;·&nbsp;
@@ -142,16 +139,15 @@ Team work 工作流可以用到私有网络内每台已连接主机上的对话�
 
 ### 01 · 安装主机
 
-1. 安装桌面版。macOS 将 **TaroBird.app**拖入「应用程序」（已通过 Apple 公证）。Windows 运行安装程序；安装包暂未进行代码签名，若出现 SmartScreen 提示，请点击「更多信息 → 仍要运行」。Linux（x64/arm64，第一阶段）可解压通用 `tar.gz` 目录、运行 `AppImage`，或一条命令从源码构建（见 [Linux 桌面端与打包指南](docs/linux-desktop.zh-CN.md)）。已安装的 Mac 用户优先在 **设置 → 通用 → 应用更新** 中原地升级，保留现有安装位置；不要同时保留 TaroBot.app 与 TaroBird.app。手动升级请按[更名过渡说明](docs/client/artifact-branding-2026-11-05.md#upgrading-an-existing-mac)操作。
+1. 安装桌面版。Windows 运行安装程序；安装包暂未进行代码签名，若出现 SmartScreen 提示，请点击「更多信息 → 仍要运行」。
 2. 首次启动时选择 **将这台电脑设为主机**，并为电脑命名。
 3. 新建 Bot，选择本机已安装的引擎。
 
 ### 02 · 配对手机
 
-1. 在手机上安装 TaroBird。**iOS**：从 [App Store 下载正式版](https://apps.apple.com/app/tarobird/id6828071641)，或先安装 Apple 的 TestFlight App，再[加入公开测试](https://testflight.apple.com/join/ByFWEfFW)。App Store 可用性因国家或地区而异，目前中国大陆商店暂未上架。**Android**：从 [Google Play](https://play.google.com/store/apps/details?id=com.tarobot.client) 安装，或从 [Releases](https://github.com/swapxss/tarobird/releases/latest) 下载 APK。
-2. 在电脑上打开 **设置 → 网络与连接 → 添加设备**，选择[联机方式](#联机方式)并生成二维码。首次生成时主机会短暂重启，建议待当前任务完成后操作。
-3. 在手机上打开 TaroBird，点击 **扫描连接二维码**；也可以选择 **导入二维码图片** 或 **粘贴连接信息**。
-4. 手机将显示 **8 位配对码**（5 分钟内有效）。在电脑上输入该配对码并点击 **确认配对**，手机即自动进入聊天。
+1. 在电脑上打开 **设置 → 网络与连接 → 添加设备**，选择[联机方式](#联机方式)并生成二维码。首次生成时主机会短暂重启，建议待当前任务完成后操作。
+2. 在手机上打开 TaroBird，点击 **扫描连接二维码**；也可以选择 **导入二维码图片** 或 **粘贴连接信息**。
+3. 手机将显示 **8 位配对码**（5 分钟内有效）。在电脑上输入该配对码并点击 **确认配对**，手机即自动进入聊天。
 
 ### 03 · 外出访问
 
@@ -523,7 +519,6 @@ TaroBird 是开源、自托管的 AI 智能体 IM，也是一个聊天式的 ADE
 <details>
 <summary><b>支持哪些平台？</b></summary>
 
-桌面 App 有 macOS（Apple 芯片）、Windows（x64）与 Linux（x64/arm64，第一阶段：提供通用 `tar.gz` 目录、`AppImage` 及免签名一键源码构建；需要 GNOME Keyring 或 KWallet Secret Service，更新为仅提示并附带发行版关闭开关，支持 X11 远程屏幕主机，详见 [Linux 桌面端指南](docs/linux-desktop.zh-CN.md)）。iOS 可在 App Store 下载（目前中国大陆商店未上架），也有 TestFlight 公测。Android 可从 [Google Play](https://play.google.com/store/apps/details?id=com.tarobot.client) 安装，也可在 [Releases](https://github.com/swapxss/tarobird/releases/latest) 提供 APK。无界面的 TaroBird CLI 可以把电脑或服务器（包括 Linux，支持 systemd 用户服务）作为主机运行，配对过的浏览器也可以使用主机自带的[网页版](docs/client/web-client.zh-CN.md)。
 
 </details>
 

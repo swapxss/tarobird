@@ -10,9 +10,6 @@
 
 <p align="center">
   <a href="https://github.com/swapxss/tarobird/releases/latest"><b>Download</b></a> &nbsp;·&nbsp;
-  <a href="https://apps.apple.com/app/tarobird/id6828071641"><b>iOS App Store</b></a> &nbsp;·&nbsp;
-  <a href="https://play.google.com/store/apps/details?id=com.tarobot.client"><b>Android · Google Play</b></a> &nbsp;·&nbsp;
-  <a href="https://testflight.apple.com/join/ByFWEfFW"><b>iOS TestFlight beta</b></a> &nbsp;·&nbsp;
   <a href="docs/client/web-client.md"><b>Web</b></a> &nbsp;·&nbsp;
   <a href="#quick-start"><b>Quick start</b></a> &nbsp;·&nbsp;
   <a href="#whats-new">What’s new</a> &nbsp;·&nbsp;
@@ -142,16 +139,15 @@ Team work workflows can use conversations on every connected host in your privat
 
 ### 01 · Install the host
 
-1. Install the desktop App. On macOS, drag **TaroBird.app** into Applications; the App is notarized by Apple. On Windows, run the installer. The installer is not yet code-signed, so if SmartScreen appears, choose **More info → Run anyway**. On Linux (x64/arm64, Phase 1), unpack the generic `tar.gz`, run the `AppImage`, or build from source in one command ([Linux desktop & packager guide](docs/linux-desktop.md)). Existing Mac users should use **Settings → General → App updates** to keep their current installation location; do not keep both TaroBot.app and TaroBird.app. For a manual upgrade, follow the [rename transition](docs/client/artifact-branding-2026-11-05.md#upgrading-an-existing-mac).
+1. Install the desktop App. On Windows, run the installer. The installer is not yet code-signed, so if SmartScreen appears, choose **More info → Run anyway**.
 2. On first launch, choose **Use this computer as a host** and name the computer.
 3. Create a Bot with an engine installed on this computer.
 
 ### 02 · Pair your phone
 
-1. Install TaroBird on your phone. **iOS:** download the stable app from the [App Store](https://apps.apple.com/app/tarobird/id6828071641), or install Apple’s TestFlight app and [join the public beta](https://testflight.apple.com/join/ByFWEfFW). App Store availability varies by country or region; TaroBird is not currently listed in mainland China. **Android:** install from [Google Play](https://play.google.com/store/apps/details?id=com.tarobot.client) or download the APK from [Releases](https://github.com/swapxss/tarobird/releases/latest).
-2. On the computer, open **Settings → Network & connections → Add device**, choose a [connection option](#connection-options) and generate the QR code. The host restarts briefly the first time, so let current tasks finish first.
-3. On the phone, open TaroBird and tap **Scan connection QR code**, or use **Import a QR image** or **Paste connection details**.
-4. The phone displays an **8-digit pairing code**, valid for 5 minutes. Enter it on the computer and click **Approve pairing**; the phone then opens your chats automatically.
+1. On the computer, open **Settings → Network & connections → Add device**, choose a [connection option](#connection-options) and generate the QR code. The host restarts briefly the first time, so let current tasks finish first.
+2. On the phone, open TaroBird and tap **Scan connection QR code**, or use **Import a QR image** or **Paste connection details**.
+3. The phone displays an **8-digit pairing code**, valid for 5 minutes. Enter it on the computer and click **Approve pairing**; the phone then opens your chats automatically.
 
 ### 03 · Connect from anywhere
 
@@ -480,7 +476,6 @@ One Bot can hold many independent conversations that share its persona, model an
 | :--- | :--- |
 | [Details](docs/details.md) | Features, engines and permissions, private network, cross-host tasks, CLI, prompt queue, isolation and sharing, architecture, where data goes, updating, building from source, project status, naming and compatibility |
 | [Documentation index](docs/README.en.md) | Every design, setup and verification document |
-| [Website](https://swapxss.github.io/tarobird-site/) | Product tour and platform downloads |
 | [Releases](https://github.com/swapxss/tarobird/releases/latest) | Installers and release notes |
 
 ## FAQ
@@ -523,7 +518,6 @@ Many of them focus on one agent at a time. TaroBird manages several agents the w
 <details>
 <summary><b>Which platforms are supported?</b></summary>
 
-Desktop Apps for macOS (Apple silicon), Windows (x64), and Linux (x64/arm64, Phase 1: generic `tar.gz` directory, `AppImage`, and one-command unsigned source build; requires GNOME Keyring or KWallet Secret Service, notice-only updates with a packager disable switch, X11 remote screen hosting — see [Linux desktop guide](docs/linux-desktop.md)). iOS on the App Store (not currently listed in mainland China) and as a public TestFlight beta. Android on [Google Play](https://play.google.com/store/apps/details?id=com.tarobot.client) and as an APK from [Releases](https://github.com/swapxss/tarobird/releases/latest). The headless TaroBird CLI runs a host on computers and servers, including Linux (with systemd user service), and a paired browser can use the host's [web client](docs/client/web-client.md).
 
 </details>
 

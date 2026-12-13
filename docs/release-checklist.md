@@ -7,15 +7,9 @@ the source-only migration. For its first release, verify the new repository's
 updater access and the one-time upgrade path from historical binaries, following
 [repository migration](repository-migration.md).
 
-Include the [iOS App Store listing](https://apps.apple.com/app/tarobird/id6828071641)
-in each release's installation section, labelled **iOS App Store (stable)**,
-alongside the [iOS public TestFlight invitation](https://testflight.apple.com/join/ByFWEfFW),
-labelled **iOS TestFlight public beta**. Before publication, verify both destinations
-belong to TaroBird and check the App Store's actually available version and regions;
-do not imply a new store build is available merely because it was uploaded or
-released on GitHub. Keep the English and Chinese README download and phone-setup
-links aligned, and retain accurate regional availability notes. TestFlight
-availability does not imply an App Store release.
+Each release's installation section lists the Windows installer published in this
+repository's Releases. There are no store listings: the build targets Windows x64
+only, so do not reference App Store, TestFlight, Google Play or APK downloads.
 
 Before packaging, run `npm run version:check` and follow [versioning](versioning.md).
 All App/CLI artifacts share `release-version.json`'s product version/source.

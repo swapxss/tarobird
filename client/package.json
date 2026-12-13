@@ -21,21 +21,12 @@
     "desktop:macos": "node scripts/macos-build.mjs",
     "desktop:linux": "node scripts/linux-build.mjs",
     "desktop:linux:arm64": "node scripts/linux-build.mjs --arch arm64",
-    "mobile:sync": "node scripts/widget-native-guard.mjs && cap sync",
-    "capacitor:sync:before": "node scripts/widget-native-guard.mjs",
-    "capacitor:copy:before": "node scripts/widget-native-guard.mjs",
-    "capacitor:copy:after": "node scripts/mobile-csp.mjs",
-    "android:open": "cap open android",
-    "ios:open": "cap open ios",
     "desktop:release": "node scripts/electron-build.mjs --production",
     "visual:fixtures": "node scripts/visual-fixtures.mjs",
     "test:webkit": "playwright test --config playwright.webkit.config.ts",
     "test:audit:browser:types": "tsc -p tsconfig.audit-browser.json",
     "test:audit:browser": "npm run build && npm run test:webkit -- --workers=1 e2e/directory-performance.spec.ts e2e/storage-memory.spec.ts e2e/deletion-result-sync.spec.ts",
-    "desktop:prepare": "npm run build --prefix .. && npm run build && node ../scripts/prepare-desktop-host.mjs",
-    "ios:doctor": "node scripts/ios-build.mjs --doctor",
-    "ios:build": "node scripts/ios-build.mjs",
-    "test:ios-release": "node --test scripts/ios-release-plan.test.mjs"
+    "desktop:prepare": "npm run build --prefix .. && npm run build && node ../scripts/prepare-desktop-host.mjs"
   },
   "dependencies": {
     "@aparajita/capacitor-biometric-auth": "10.0.0",
