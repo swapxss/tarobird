@@ -8,8 +8,8 @@
     22
   ],
   "verified": true,
-  "macRelease": "https://github.com/cloveric/tarobot/releases/tag/macos-tarobot-v1.0.124",
-  "androidRelease": "https://github.com/cloveric/tarobot/releases/tag/android-tarobot-v1.0.124",
+  "macRelease": "https://github.com/swapxss/tarobot/releases/tag/macos-tarobot-v1.0.124",
+  "androidRelease": "https://github.com/swapxss/tarobot/releases/tag/android-tarobot-v1.0.124",
   "macAssets": [
     {
       "name": "TaroBot.app.tar.gz",

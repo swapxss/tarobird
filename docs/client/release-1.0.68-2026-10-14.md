@@ -1,11 +1,11 @@
 # TaroBot 1.0.68 — macOS published; mobile and Windows pending
 
-[macOS installer](https://github.com/cloveric/tarobot/releases/tag/v0.1.419-test.1).
+[macOS installer](https://github.com/swapxss/tarobot/releases/tag/v0.1.419-test.1).
 
 This is a **partial platform release**, not a completed three-platform update.
 The Mac Apple Silicon installer contains standalone host 0.1.419 and the current
 client. Android and Windows installers remain at
-[1.0.67](https://github.com/cloveric/tarobot/releases/tag/v0.1.418-test.1).
+[1.0.67](https://github.com/swapxss/tarobot/releases/tag/v0.1.418-test.1).
 
 ## Included changes
 
@@ -62,7 +62,7 @@ Retain the original signer so an update can preserve existing App data.
 
 Windows 1.0.68 is not built or published. Its local cross-build toolchain is on the
 same unavailable volume. GitHub Actions cannot provide the alternative build:
-[source checks](https://github.com/cloveric/tarobot/actions/runs/38494853937)
+[source checks](https://github.com/swapxss/tarobot/actions/runs/38494853937)
 were rejected before startup by the account billing/spending limit. No CI success
 is claimed.
 

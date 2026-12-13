@@ -40,7 +40,7 @@ Agent Bus scheduling remains local to one host. Cross-host `messages send` is
 a separate capability. Visual ADHD controls remain desktop-only.
 
 All executable artifacts use source
-[afe3447](https://github.com/cloveric/tarobot/commit/afe344784e91b1398b5568f1f228fae3134b7d96).
+[afe3447](https://github.com/swapxss/tarobot/commit/afe344784e91b1398b5568f1f228fae3134b7d96).
 The standalone archive and desktop-bundled hosts include the same compiled host
 and shared web client. No external package registry is used.
 
@@ -64,9 +64,9 @@ and shared web client. No external package registry is used.
 
 [Sanitized verification manifest and artifact hashes](evidence/release-1.0.92-2026-10-18.json).
 
-- [Mac and CLI](https://github.com/cloveric/tarobot/releases/tag/macos-v1.0.92)
-- [Windows and CLI](https://github.com/cloveric/tarobot/releases/tag/windows-v1.0.92)
-- [Android](https://github.com/cloveric/tarobot/releases/tag/android-v1.0.92)
+- [Mac and CLI](https://github.com/swapxss/tarobot/releases/tag/macos-v1.0.92)
+- [Windows and CLI](https://github.com/swapxss/tarobot/releases/tag/windows-v1.0.92)
+- [Android](https://github.com/swapxss/tarobot/releases/tag/android-v1.0.92)
 
 The pre-release [hands-on audit](agent-bus-interaction-audit-2026-10-18.md)
 documents browser journeys, reproduced defects and focused Chromium/WebKit
@@ -77,7 +77,7 @@ synchronized; no new Simulator build, signed IPA or TestFlight upload occurred.
 Optional adapter changes since 1.0.91 are license metadata only; no adapter
 dependency or runtime change was introduced and no fleet was restarted.
 
-GitHub [Source checks](https://github.com/cloveric/tarobot/actions/runs/39123528210)
+GitHub [Source checks](https://github.com/swapxss/tarobot/actions/runs/39123528210)
 executed zero steps because of account billing/spending limits. The failed cloud
 status is not a failed local regression and is not recorded as a successful CI run.
 

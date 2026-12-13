@@ -39,7 +39,7 @@
     },
     {
       "name": "omp",
-      "repository": "https://github.com/cloveric/tarobird",
+      "repository": "https://github.com/swapxss/tarobird",
       "revision": "ffb0b70ded29f0af65ae39ab51634374825c17b8",
       "license": "AGPL-3.0-only",
       "sha256": "15487d2733fa772a2c3a9f716dae8e83de560347d876277a9ce0b4dbf2423b28",

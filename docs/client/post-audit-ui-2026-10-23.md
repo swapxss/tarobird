@@ -61,8 +61,8 @@ All changes here are client presentation or browser coverage. They add no Host
 capability and need no new CLI command. Shared route validation, identity,
 permissions and headless diagnostics are unchanged.
 
-Tailscale issues [53](https://github.com/cloveric/tarobot/issues/53) and
-[59](https://github.com/cloveric/tarobot/issues/59) distinguish automatic recovery
+Tailscale issues [53](https://github.com/swapxss/tarobot/issues/53) and
+[59](https://github.com/swapxss/tarobot/issues/59) distinguish automatic recovery
 for already authorized devices from first-time authorization, and keep the
 physical phone/cellular/P2P/DERP/multiple-host matrix open. The attached iPhone
 and a native Mac panel are not evidence that those network scenarios passed.

@@ -1,6 +1,6 @@
 # Android, macOS and Windows 1.0.65 — 2026-10-13
 
-[Download the three installers](https://github.com/cloveric/tarobot/releases/tag/v0.1.416-test.1).
+[Download the three installers](https://github.com/swapxss/tarobot/releases/tag/v0.1.416-test.1).
 
 This release packages the private host network, independent phone membership,
 and optional sidebar host grouping. Each computer brings its own Bots and data;

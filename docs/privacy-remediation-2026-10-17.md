@@ -89,10 +89,10 @@ The 3 equivalent legacy fixture cases in the current TaroBot tree also passed.
 
 ## Verified GitHub execution
 
-- Legacy public repository: [Secret scanning run 39046669494](https://github.com/cloveric/tarocub/actions/runs/39046669494)
+- Legacy public repository: [Secret scanning run 39046669494](https://github.com/swapxss/tarocub/actions/runs/39046669494)
   completed successfully on implementation commit `577105e`. Download checksum,
   guard regressions and full reachable-history scanning all executed and passed.
-- Private TaroBot: [Secret scanning run 39046660755](https://github.com/cloveric/tarobot/actions/runs/39046660755)
+- Private TaroBot: [Secret scanning run 39046660755](https://github.com/swapxss/tarobot/actions/runs/39046660755)
   on implementation commit `17325ab` executed **zero steps**. GitHub reported an
   account payment/spending-limit block. Its local staged and full-history scans
   passed; this is not a successful private-repository cloud run.

@@ -19,7 +19,7 @@ membership 2; schema 18, accepting input schemas 1–18. Android versionCode
 2026101803 retains the original package ID and signer. Desktop update keys are
 unchanged. No external package registry or optional transport fleet is changed.
 
-Executable source: [35130bb](https://github.com/cloveric/tarobot/commit/35130bbb2cf91300f3e7f5d8f99bf81a5c88da64).
+Executable source: [35130bb](https://github.com/swapxss/tarobot/commit/35130bbb2cf91300f3e7f5d8f99bf81a5c88da64).
 
 ## Verification
 
@@ -42,9 +42,9 @@ Executable source: [35130bb](https://github.com/cloveric/tarobot/commit/35130bbb
 
 [Sanitized evidence and artifact hashes](evidence/release-1.0.93-2026-10-18.json).
 
-- [Mac and CLI](https://github.com/cloveric/tarobot/releases/tag/macos-v1.0.93)
-- [Windows and CLI](https://github.com/cloveric/tarobot/releases/tag/windows-v1.0.93)
-- [Android](https://github.com/cloveric/tarobot/releases/tag/android-v1.0.93)
+- [Mac and CLI](https://github.com/swapxss/tarobot/releases/tag/macos-v1.0.93)
+- [Windows and CLI](https://github.com/swapxss/tarobot/releases/tag/windows-v1.0.93)
+- [Android](https://github.com/swapxss/tarobot/releases/tag/android-v1.0.93)
 
 The first full run overlapped native packaging and reported three
 `host_update_runtime_probe_failed` errors in the upgrade tests, at the existing
@@ -53,8 +53,8 @@ file passed, followed by the complete source gate. No code or timeout was
 changed. Concurrent build load is a plausible explanation, not a proven root
 cause; the initial failure is retained in the local release evidence.
 
-GitHub [Source checks](https://github.com/cloveric/tarobot/actions/runs/39125107023)
-and [Secret scanning](https://github.com/cloveric/tarobot/actions/runs/39125107093)
+GitHub [Source checks](https://github.com/swapxss/tarobot/actions/runs/39125107023)
+and [Secret scanning](https://github.com/swapxss/tarobot/actions/runs/39125107093)
 executed zero steps due to account billing/spending limits. Local results do not
 represent successful cloud jobs. Android install/OAuth, physical Windows and
 other live engines were not repeated. iOS source versions were synchronized;

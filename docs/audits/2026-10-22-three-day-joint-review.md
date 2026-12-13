@@ -189,5 +189,5 @@ the current source plus this wording change verified:
 
 Local evidence: `/Volumes/gdrive/taro-tmp/tarobot-capacity-followup-20261022`.
 The installed App/Host was not replaced or restarted. Locked-screen native
-acceptance remains open in [issue #60](https://github.com/cloveric/tarobot/issues/60);
+acceptance remains open in [issue #60](https://github.com/swapxss/tarobot/issues/60);
 these browser checks do not close it or remove the release gate above.

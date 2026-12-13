@@ -67,7 +67,7 @@ function buildPluginEntry(options: {
       description: `${options.name} official test plugin`,
       descriptionZh: `${options.nameZh}官方测试扩展`,
       icon: "sparkles",
-      source: { repository: "cloveric/tarobird-plugins", commit: "123456789abc" },
+      source: { repository: "swapxss/tarobird-plugins", commit: "123456789abc" },
       artifact: { sha256, sizeBytes: bytes.byteLength },
       entry: `${options.id}-${options.version}.html`,
       platforms: ["desktop", "phone"],
@@ -146,7 +146,7 @@ test.describe("Official Plugin Catalog Discovery & Updates (#385)", () => {
         schemaVersion: 1,
         catalogVersion: version,
         publishedAt: "2026-12-02T12:00:00Z",
-        repository: "cloveric/tarobird-plugins",
+        repository: "swapxss/tarobird-plugins",
         entries,
       };
       catalogBytes = Buffer.from(JSON.stringify(payload, null, 2), "utf8");
@@ -404,7 +404,7 @@ test.describe("Official Plugin Catalog Discovery & Updates (#385)", () => {
         schemaVersion: 1,
         catalogVersion: version,
         publishedAt: "2026-12-02T12:00:00Z",
-        repository: "cloveric/tarobird-plugins",
+        repository: "swapxss/tarobird-plugins",
         entries,
       };
       catalogBytes = Buffer.from(JSON.stringify(payload, null, 2), "utf8");
@@ -633,7 +633,7 @@ test("an installed plugin shows its own icon in the side panel, Workbench and ph
   const sketchEntry = buildPluginEntry({ id: "tarobird.icon-sketch", name: "Sketch", nameZh: "速写板", version: "1.0.0", html: pages["/sketch-1.0.0.html"]!, downloadUrl: `${origin}/sketch-1.0.0.html`, compatibility: { ...compatibility, platforms: ["desktop"] } });
   const sketch = { ...sketchEntry, manifest: { ...sketchEntry.manifest, icon: "image", platforms: ["desktop"], contributions: [{ kind: "workbench-item", id: "board", title: "Sketch", titleZh: "速写板", icon: "drawing" }] } } as OfficialPluginCatalogEntry;
   for (const entry of [weather, sketch]) pluginManifestSchema.parse(entry.manifest);
-  const payload: OfficialPluginCatalog = { schemaVersion: 1, catalogVersion: 1, publishedAt: "2026-12-06T12:00:00Z", repository: "cloveric/tarobird-plugins", entries: [weather, sketch] };
+  const payload: OfficialPluginCatalog = { schemaVersion: 1, catalogVersion: 1, publishedAt: "2026-12-06T12:00:00Z", repository: "swapxss/tarobird-plugins", entries: [weather, sketch] };
   catalogBytes = Buffer.from(JSON.stringify(payload, null, 2), "utf8");
   signatureText = signMinisign(catalogBytes, keypair, 1);
 

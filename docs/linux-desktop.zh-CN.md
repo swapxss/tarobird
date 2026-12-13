@@ -22,7 +22,7 @@ TaroBird 以两种方式支持 Linux：
 ### 构建命令
 
 ```sh
-git clone https://github.com/cloveric/tarobird.git
+git clone https://github.com/swapxss/tarobird.git
 cd tarobird
 npm ci
 npm ci --prefix client

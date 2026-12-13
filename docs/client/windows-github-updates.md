@@ -146,7 +146,7 @@ References: [GitHub OAuth device flow](https://docs.github.com/en/apps/oauth-app
 
 ## Public repository: no GitHub sign-in (2026-11-07)
 
-`cloveric/tarobird` is public, so signed builds now write
+`swapxss/tarobird` is public, so signed builds now write
 `"public": true` into `plugins.github-updates` (a private fork sets
 `TAROBOT_GITHUB_PRIVATE=true` to keep the sign-in flow). With that flag the
 native updater:

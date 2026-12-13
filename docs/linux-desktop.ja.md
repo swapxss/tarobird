@@ -22,7 +22,7 @@ TaroBird は Linux を次の 2 通りの方法でサポートしています：
 ### コマンド
 
 ```sh
-git clone https://github.com/cloveric/tarobird.git
+git clone https://github.com/swapxss/tarobird.git
 cd tarobird
 npm ci
 npm ci --prefix client

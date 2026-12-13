@@ -1,6 +1,6 @@
 # TaroBird release checklist
 
-Publish only to `cloveric/tarobird`. Write GitHub Release titles and notes in
+Publish only to `swapxss/tarobird`. Write GitHub Release titles and notes in
 English. Do not import old releases; the first release here is the then-current
 version, built from this repository's own source commit. No Release is part of
 the source-only migration. For its first release, verify the new repository's
@@ -585,7 +585,7 @@ an immediate rebuild, dependency upgrade or new publication.
   Preserve one owner for system-bar/keyboard insets; do not blindly add another
   edge-to-edge helper or delete older-Android compatibility handling just to
   suppress a warning.
-  For [#503](https://github.com/cloveric/tarobird/issues/503), run
+  For [#503](https://github.com/swapxss/tarobird/issues/503), run
   `python3 scripts/check-android-edge-to-edge.py PLAY.aab --dexdump "$ANDROID_HOME/build-tools/36.0.0/dexdump"`
   on the Play bundle. It checks the app-owned bytecode for deprecated window
   calls and verifies that `NativeAppearance` calls the AndroidX Activity

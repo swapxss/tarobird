@@ -6,8 +6,8 @@ The product is **TaroBird** (`tarobird`). Read
 
 ## Canonical repository and releases
 
-The active repository is **cloveric/tarobird**, initially private. The former
-`cloveric/tarobot` repository is a private historical archive. All new development
+The active repository is **swapxss/tarobird**, initially private. The former
+`swapxss/tarobot` repository is a private historical archive. All new development
 and future releases belong here. Never merge or mirror old history, PR refs,
 tags, Actions records or release assets into this repository. Port a reviewed
 source patch when an old change is needed.
@@ -20,7 +20,7 @@ versioning; migration does not reset the product version. Corrected same-version
 package replacements follow the verification, counter and disclosure rules in
 [versioning](docs/versioning.md).
 
-Before the first new release, build with `TAROBOT_GITHUB_REPOSITORY=cloveric/tarobird`
+Before the first new release, build with `TAROBOT_GITHUB_REPOSITORY=swapxss/tarobird`
 and verify updater OAuth access and downloaded signatures for this repository.
 Existing binaries still use the historical update endpoint. Preserve their old
 downloads and verify a one-time upgrade path without changing App identities,
@@ -51,8 +51,8 @@ privacy, signatures or affected-runtime checks. See the
 
 ## Official homepage and release updates
 
-The official homepage is <https://cloveric.github.io/tarobird-site/>; its source
-repository is **cloveric/tarobird-site**. For every owner-authorized stable release,
+The official homepage is <https://swapxss.github.io/tarobird-site/>; its source
+repository is **swapxss/tarobird-site**. For every owner-authorized stable release,
 update and deploy the homepage to reflect the published version, platform
 downloads, release link and affected feature descriptions or screenshots. Keep
 the existing page structure and keep its Chinese and English content aligned.

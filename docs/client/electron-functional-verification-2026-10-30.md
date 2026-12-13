@@ -8,7 +8,7 @@ not installed production acceptance or a claim of no bugs.
 
 Source: `f1f61429cb8da40b438c1e5019c073975eb95444`, App 1.0.120,
 Host/CLI 0.1.465. The Mac and CLI release has been
-[published](https://github.com/cloveric/tarobot/releases/tag/macos-tarobot-v1.0.120)
+[published](https://github.com/swapxss/tarobot/releases/tag/macos-tarobot-v1.0.120)
 and all six downloaded assets verified. At this checkpoint the installed Mac
 remains 1.0.119 / Host 0.1.464: guarded activation is waiting for active work.
 The terminal CLI has independently been updated to 0.1.465.

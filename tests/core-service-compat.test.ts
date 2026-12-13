@@ -4099,7 +4099,7 @@ describe("core service compatibility profile", () => {
           chatId: "oc_group",
           chatType: "group",
           mentionedBot: false,
-          content: "/group@cloveric17bot allow",
+          content: "/group@swapxss17bot allow",
         }),
       });
 

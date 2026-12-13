@@ -1,6 +1,6 @@
 # Porcelain detail polish: PR 61 review
 
-PR: <https://github.com/cloveric/tarobot/pull/61>.
+PR: <https://github.com/swapxss/tarobot/pull/61>.
 
 The change refines Porcelain and Monochrome surfaces, sidebar selection, menus,
 settings, attachment tiles and phone action sheets. It retains the existing

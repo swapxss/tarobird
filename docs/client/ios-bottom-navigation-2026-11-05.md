@@ -32,7 +32,7 @@ engine behavior and commands are unchanged. No release or installation occurs.
 
 Browser platform hints and injected safe insets are layout evidence, not
 physical-device acceptance. The supplied real screenshot and test artifacts
-remain outside Git. Uploads use the new private `cloveric/tarobird` repository
+remain outside Git. Uploads use the new private `swapxss/tarobird` repository
 and its exact staged/outgoing privacy and Gitleaks gates.
 
 ## Separator spacing follow-up (2026-11-11)

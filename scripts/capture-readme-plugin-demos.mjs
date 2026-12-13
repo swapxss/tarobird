@@ -28,7 +28,7 @@ const { version } = JSON.parse(await readFile(path.join(root, 'client/package.js
 const provenance = await captureProvenance(root);
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 const ffmpeg = (args, cwd) => promisify(execFile)('ffmpeg', ['-y', '-v', 'error', ...args], { cwd, maxBuffer: 10 * 1024 * 1024 });
-const plugins = [['cloveric.weather', 'weather'], ['tarobird.calculator', 'calculator'], ['tarobird.drawing-board', 'drawing-board']];
+const plugins = [['swapxss.weather', 'weather'], ['tarobird.calculator', 'calculator'], ['tarobird.drawing-board', 'drawing-board']];
 const names = {
   zh: { host: '工作室 Mac', bot: '设计伙伴', chat: '发布准备', city: '上海' },
   en: { host: 'Studio Mac', bot: 'Design partner', chat: 'Launch prep', city: 'London' },
@@ -100,7 +100,7 @@ try {
       await modal.getByRole('button', { name: label('关闭') }).first().click();
       await modal.waitFor({ state: 'hidden' });
       // 1.10: side-panel plugins are tiles on the unified side panel's start page (labels follow the App language).
-      const titles = { 'cloveric.weather': /^(?:Weather|天气)$/, 'tarobird.calculator': /^(?:Calculator|计算器)$/, 'tarobird.drawing-board': /^(?:Drawing Board|绘画板)$/ };
+      const titles = { 'swapxss.weather': /^(?:Weather|天气)$/, 'tarobird.calculator': /^(?:Calculator|计算器)$/, 'tarobird.drawing-board': /^(?:Drawing Board|绘画板)$/ };
       const openPanel = async id => {
         const start = page.locator('.workbench-start').filter({ visible: true });
         const newTab = page.getByRole('button', { name: label('新标签页'), exact: true }).filter({ visible: true });
@@ -122,7 +122,7 @@ try {
       };
       const clips = [];
       // Weather: type a city, pick the first match, read the current conditions and forecast.
-      let frame = await openPanel('cloveric.weather');
+      let frame = await openPanel('swapxss.weather');
       clips.push(await recordPanel(page, await panelClip(), path.join(directory, 'weather'), async () => {
         await sleep(700);
         const input = frame.locator('#city-query'); await input.click(); await input.pressSequentially(n.city, { delay: 110 });

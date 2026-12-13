@@ -6,12 +6,12 @@ This development preview makes disconnected Bot visibility optional on phones an
 
 - App: **1.0.84**, macOS arm64 / Windows x64 / Android.
 - Android: **2026101702**, original `com.tarocub.client` identity and signing certificate.
-- Bundled host and standalone CLI: **0.1.432**. Executable source: **[8e94d5d](https://github.com/cloveric/tarobot/commit/8e94d5dae73936e4f1472b1ae9cc3ccf2ee1558c)**; artifact digests are recorded in the verification receipt.
+- Bundled host and standalone CLI: **0.1.432**. Executable source: **[8e94d5d](https://github.com/swapxss/tarobot/commit/8e94d5dae73936e4f1472b1ae9cc3ccf2ee1558c)**; artifact digests are recorded in the verification receipt.
 - Client protocol **1**, network membership **2**, Hub schema **17**, supported upgrade input schemas **1–17**. Never open a newer database with an older incompatible runtime.
 - Bundled Node **24.14.0**; standalone CLI needs Node 20.17+ (official Node 24 recommended).
 - These changes are presentation-only: no new CLI command or host authorization behavior. The matching CLI archive includes the same updated web client and shared host as the desktop bundles. Existing Bot-to-Bot commands remain available; Agent Bus remains local.
 
-[Release downloads and SHA-256 checksums](https://github.com/cloveric/tarobot/releases/tag/v0.1.432-test.1).
+[Release downloads and SHA-256 checksums](https://github.com/swapxss/tarobot/releases/tag/v0.1.432-test.1).
 
 ## Independent review and fixes
 
@@ -57,4 +57,4 @@ Offline-history browser fixtures explicitly enable “Show disconnected Bots” 
 
 Updating the phone changes its interface, not a remote host. Desktop-managed hosts should finish active work before restarting. CLI-managed hosts use the documented stage/apply workflow; installing a command does not switch an existing frozen service. Publication itself does not restart production Apps, Hubs or optional adapters.
 
-Mac packages use ad-hoc signing without Apple notarization. Windows is an unsigned x64 cross-build. Browser and emulator checks are not physical Android or native Windows GUI acceptance, and prior physical-host results are not relabeled as this installer’s results. Cloud [Source checks run 38987624265](https://github.com/cloveric/tarobot/actions/runs/38987624265) did **not start**: GitHub reports failed account payments or an increased spending limit is required. Both jobs have no executed steps. Local results are not cloud CI success.
+Mac packages use ad-hoc signing without Apple notarization. Windows is an unsigned x64 cross-build. Browser and emulator checks are not physical Android or native Windows GUI acceptance, and prior physical-host results are not relabeled as this installer’s results. Cloud [Source checks run 38987624265](https://github.com/swapxss/tarobot/actions/runs/38987624265) did **not start**: GitHub reports failed account payments or an increased spending limit is required. Both jobs have no executed steps. Local results are not cloud CI success.

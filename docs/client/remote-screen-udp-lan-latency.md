@@ -1,6 +1,6 @@
 # Remote screen over UDP on a LAN: latency causes, fixes and measurements (#747)
 
-Issue [#747](https://github.com/cloveric/tarobird/issues/747): on one local
+Issue [#747](https://github.com/swapxss/tarobird/issues/747): on one local
 network the UDP path felt far worse than TCP. This page records what was
 measured on two real computers, the two causes found, what the fix changes and
 what is still not measured.

@@ -8,7 +8,7 @@ existing TaroBot host on a Mac, computer or VPS, using the same conversations,
 folders, themes, attachments and approvals as the other clients. It does **not**
 run a local Hub or Bot engine on Windows in this release.
 
-Download: [Windows test release](https://github.com/cloveric/tarobot/releases/tag/v0.1.415-windows-test.1).
+Download: [Windows test release](https://github.com/swapxss/tarobot/releases/tag/v0.1.415-windows-test.1).
 
 ## Connect
 

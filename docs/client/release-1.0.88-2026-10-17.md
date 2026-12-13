@@ -62,10 +62,10 @@ Claude/Kimi/DeepSeek/Antigravity live acceptance and physical two-host collabora
 were not repeated in this packaging pass. Their source regressions are distinct
 from real-device verification. No tests were weakened for the release.
 
-- [Mac Apple Silicon / CLI](https://github.com/cloveric/tarobot/releases/tag/macos-v1.0.88).
-- [Windows x64 / CLI](https://github.com/cloveric/tarobot/releases/tag/windows-v1.0.88).
-- [Android](https://github.com/cloveric/tarobot/releases/tag/android-v1.0.88).
-- [Executable source a7f50f3](https://github.com/cloveric/tarobot/commit/a7f50f39c84b886b7364fa72b4c9017fdbfd7303).
+- [Mac Apple Silicon / CLI](https://github.com/swapxss/tarobot/releases/tag/macos-v1.0.88).
+- [Windows x64 / CLI](https://github.com/swapxss/tarobot/releases/tag/windows-v1.0.88).
+- [Android](https://github.com/swapxss/tarobot/releases/tag/android-v1.0.88).
+- [Executable source a7f50f3](https://github.com/swapxss/tarobot/commit/a7f50f39c84b886b7364fa72b4c9017fdbfd7303).
 - [Artifact hashes and publication receipts](evidence/release-1.0.88-2026-10-17.json).
 
 All three releases were published and downloaded again. Each downloaded file
@@ -78,7 +78,7 @@ independent background-process cancellation or server-side run-ID atomic stop.
 Old files without reliable run ownership stay accessible in their original
 messages and File Center rather than being guessed into a background report.
 
-[GitHub Source checks 39033555895](https://github.com/cloveric/tarobot/actions/runs/39033555895)
+[GitHub Source checks 39033555895](https://github.com/swapxss/tarobot/actions/runs/39033555895)
 did not start either job (zero executed steps), because GitHub reported failed
 account payments or a spending limit. Local verification is recorded separately
 and is not GitHub CI success.

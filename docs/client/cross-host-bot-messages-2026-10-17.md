@@ -117,7 +117,7 @@ Bot 可以读到卡片文字，但不能答卡；如果旧主机或
 - 新增覆盖：名称唯一/重名/不存在/改名后 ID；默认独立协作对话；队列顺序和旧 worker 门禁；原生问题卡未被误答；控制命令拒绝；未授权、撤销、签名、过期和密钥轮换；层数/频率；断线后只投递一次；超过一整块的文件上传、完整哈希回传；审计；常驻引擎本轮身份参数。
 - 真实 HTTPS 套接字测试 3 项通过：既有上传路径、正常 CA 校验、已收到 POST 后断线不切换线路重发。它们在一台 Mac 上运行，不计作两台物理电脑验收。
 - `client/e2e/bot-message-source.spec.ts` 通过：桌面和 390×844 手机视口来源标记可见，刷新后保留；截图已检查。这是浏览器 UI 验收，不冒充 Android 真机。
-- GitHub Actions 本次 Source checks **未执行**：账号付款失败或额度限制导致 job 未启动，不能写成云端通过。固定最终验收提交的两个 job 均无已执行步骤，见 [本次检查](https://github.com/cloveric/tarobot/actions/runs/38939738420)。
+- GitHub Actions 本次 Source checks **未执行**：账号付款失败或额度限制导致 job 未启动，不能写成云端通过。固定最终验收提交的两个 job 均无已执行步骤，见 [本次检查](https://github.com/swapxss/tarobot/actions/runs/38939738420)。
 
 物理验收使用真实 Mac 主机（darwin/arm64）与 Windows 主机（win32/x64），Node 均为 24.14.0。两边运行固定提交的隔离 Hub，采用全新身份/状态目录和真实 Codex sender/receiver，经过既有签名 propose/admit/join 流程组网；未替换生产安装、未迁移现有聊天。两端 sender ID 和 receiver ID 有意相同，用来验证主机身份参与定位。CLI 本身始终只连接已运行的测试 Hub。
 

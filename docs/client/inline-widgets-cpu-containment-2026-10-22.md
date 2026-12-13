@@ -198,11 +198,11 @@ no new graphics in both the existing v5 session and a new v3 session, while save
 history remained readable. This is one real-model run, not a universal choice or
 latency guarantee.
 
-The source implementation is committed as [`bcffbb9`](https://github.com/cloveric/tarobot/commit/bcffbb9098d2a211f291dc88548673b1f8f02d04).
+The source implementation is committed as [`bcffbb9`](https://github.com/swapxss/tarobot/commit/bcffbb9098d2a211f291dc88548673b1f8f02d04).
 Both GitHub push workflows were created but their jobs did not start. Their
 annotations report failed account payments or a spending limit: [Source
-checks](https://github.com/cloveric/tarobot/actions/runs/39724863256) and
-[Secret scanning](https://github.com/cloveric/tarobot/actions/runs/39724863133).
+checks](https://github.com/swapxss/tarobot/actions/runs/39724863256) and
+[Secret scanning](https://github.com/swapxss/tarobot/actions/runs/39724863133).
 The local checks above are separate evidence, not a GitHub CI pass.
 
 No installed App replacement, package release, physical phone, Windows native,

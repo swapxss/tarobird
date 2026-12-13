@@ -1,6 +1,6 @@
 # Experimental UDP screen transport
 
-[Issue #80](https://github.com/cloveric/tarobird/issues/80) adds an opt-in
+[Issue #80](https://github.com/swapxss/tarobird/issues/80) adds an opt-in
 Host policy. New viewers and capture services negotiate the feature when a
 screen session opens. The existing **UDP boost (experimental)** checkbox is
 off by default and uses the saved Host preference. Off means TCP at every
@@ -44,7 +44,7 @@ reported WebRTC `encoderImplementation` and active input channel (`UDP DataChann
 or `TCP`) when negotiated. The Hub can confirm UDP playback without observing the
 exact path. Older peers and unavailable WebRTC runtimes use TCP.
 
-With [Issue #360](https://github.com/cloveric/tarobird/issues/360) (`screen.rtc-h264-v1`
+With [Issue #360](https://github.com/swapxss/tarobird/issues/360) (`screen.rtc-h264-v1`
 and `screen.rtc-input-v1`), all qualities (720p, 1080p, 2K, and Up to 3K) prefer
 hardware-backed H.264 (`packetization-mode=1`, High/Main/Baseline profiles ahead
 of software `42e0` / OpenH264) over WebRTC with automatic VP8 fallback. The
@@ -57,7 +57,7 @@ exact `meta.timestamp` (VP8) or a sound 90 kHz RTP clock interval proof
 `[cMin, cMax]` (hardware H.264) so delayed pre-reset or stale frames can never
 pass freshness or generation checks. The viewer sets `playoutDelayHint = 0` and
 `jitterBufferTarget = 0` when supported. Those two only lower the minimum
-delay, so since [Issue #747](https://github.com/cloveric/tarobird/issues/747)
+delay, so since [Issue #747](https://github.com/swapxss/tarobird/issues/747)
 the desktop App also forces one WebRTC field trial before Electron is ready
 (`client/electron/screen-rtc-trials.mjs`): its screen sender marks every frame
 with a playout delay of 0, so a viewer shows a frame when it arrives instead

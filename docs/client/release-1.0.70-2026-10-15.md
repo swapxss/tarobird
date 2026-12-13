@@ -1,7 +1,7 @@
 # TaroBot 1.0.70 / host and CLI 0.1.423
 
-[Mac and Windows release](https://github.com/cloveric/tarobot/releases/tag/v0.1.423-test.1)
-· [Standalone CLI](https://github.com/cloveric/tarobot/releases/tag/cli-v0.1.423)
+[Mac and Windows release](https://github.com/swapxss/tarobot/releases/tag/v0.1.423-test.1)
+· [Standalone CLI](https://github.com/swapxss/tarobot/releases/tag/cli-v0.1.423)
 
 App and standalone CLI executable sources are revision
 `c71f277f685b3196b599df060c064c1c6915b7e2`, including the comprehensive audit fixes

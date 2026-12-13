@@ -98,7 +98,7 @@ function makeTestPluginEntry(options: {
       description: `${options.name} plugin`,
       descriptionZh: `${options.name}插件`,
       icon: "sparkles",
-      source: { repository: "cloveric/tarobird-plugins", commit: "abc1234" },
+      source: { repository: "swapxss/tarobird-plugins", commit: "abc1234" },
       artifact: { sha256, sizeBytes: bytes.byteLength },
       entry: `${options.id}-${options.version}.html`,
       platforms: options.platforms ?? ["desktop", "phone"],
@@ -243,13 +243,13 @@ describe("minisign catalog signature verification", () => {
 
 describe("official catalog icon names", () => {
   it("keeps a catalog readable when an entry uses an icon name this build does not know", () => {
-    const known = makeTestPluginEntry({ id: "test.weather", name: "Weather", version: "1.0.0", html: "<p>w</p>", downloadUrl: "https://github.com/cloveric/tarobird-plugins/releases/download/weather-v1.0.0/weather-1.0.0.html" });
-    const future = makeTestPluginEntry({ id: "test.future", name: "Future", version: "1.0.0", html: "<p>f</p>", downloadUrl: "https://github.com/cloveric/tarobird-plugins/releases/download/future-v1.0.0/future-1.0.0.html" });
+    const known = makeTestPluginEntry({ id: "test.weather", name: "Weather", version: "1.0.0", html: "<p>w</p>", downloadUrl: "https://github.com/swapxss/tarobird-plugins/releases/download/weather-v1.0.0/weather-1.0.0.html" });
+    const future = makeTestPluginEntry({ id: "test.future", name: "Future", version: "1.0.0", html: "<p>f</p>", downloadUrl: "https://github.com/swapxss/tarobird-plugins/releases/download/future-v1.0.0/future-1.0.0.html" });
     const catalog = {
       schemaVersion: 1,
       catalogVersion: 3,
       publishedAt: "2026-12-05T00:00:00.000Z",
-      repository: "cloveric/tarobird-plugins",
+      repository: "swapxss/tarobird-plugins",
       entries: [
         { ...known, manifest: { ...known.manifest, icon: "weather", contributions: [{ ...known.manifest.contributions[0]!, icon: "weather" }] } },
         { ...future, manifest: { ...future.manifest, icon: "telescope", contributions: [{ ...future.manifest.contributions[0]!, icon: "telescope" }] } },
@@ -267,7 +267,7 @@ describe("official plugin compatibility evaluation", () => {
     name: "Sample",
     version: "1.0.0",
     html: "<!doctype html><html><body>sample</body></html>",
-    downloadUrl: "https://github.com/cloveric/tarobird-plugins/releases/download/sample-v1.0.0/sample-1.0.0.html",
+    downloadUrl: "https://github.com/swapxss/tarobird-plugins/releases/download/sample-v1.0.0/sample-1.0.0.html",
     platforms: ["desktop"],
     compatibility: {
       minClientVersion: "1.7.0",
@@ -395,7 +395,7 @@ describe("OfficialPluginCatalogService & Hub endpoints", () => {
         schemaVersion: 1,
         catalogVersion,
         publishedAt: "2026-12-02T12:00:00Z",
-        repository: "cloveric/tarobird-plugins",
+        repository: "swapxss/tarobird-plugins",
         entries,
       };
       currentCatalogJson = Buffer.from(JSON.stringify(cat, null, 2), "utf8");
@@ -567,7 +567,7 @@ describe("OfficialPluginCatalogService & Hub endpoints", () => {
         schemaVersion: 1,
         catalogVersion,
         publishedAt: "2026-12-02T12:00:00Z",
-        repository: "cloveric/tarobird-plugins",
+        repository: "swapxss/tarobird-plugins",
         entries,
       };
       currentCatalogJson = Buffer.from(JSON.stringify(cat, null, 2), "utf8");
@@ -770,7 +770,7 @@ describe("PluginRegistry verified remote discovery, opt-in updates, and fail-clo
       name: "Weather",
       version: "1.0.0",
       html: htmlV1,
-      downloadUrl: "https://github.com/cloveric/tarobird-plugins/releases/download/weather-v1.0.0/weather-1.0.0.html",
+      downloadUrl: "https://github.com/swapxss/tarobird-plugins/releases/download/weather-v1.0.0/weather-1.0.0.html",
       compatibility: { minClientVersion: "1.7.0", minHostVersion: "1.7.0", runtimes: ["web-chromium"] },
     });
     const entryV2 = makeTestPluginEntry({
@@ -778,7 +778,7 @@ describe("PluginRegistry verified remote discovery, opt-in updates, and fail-clo
       name: "Weather",
       version: "1.1.0",
       html: htmlV2,
-      downloadUrl: "https://github.com/cloveric/tarobird-plugins/releases/download/weather-v1.1.0/weather-1.1.0.html",
+      downloadUrl: "https://github.com/swapxss/tarobird-plugins/releases/download/weather-v1.1.0/weather-1.1.0.html",
       compatibility: { minClientVersion: "1.7.0", minHostVersion: "1.7.0", runtimes: ["web-chromium"] },
     });
     // A later App can recognize these glyphs after finding the same signed manifest on disk.
@@ -789,7 +789,7 @@ describe("PluginRegistry verified remote discovery, opt-in updates, and fail-clo
       name: "Future Only",
       version: "2.0.0",
       html: "<!doctype html><html><body>Future</body></html>",
-      downloadUrl: "https://github.com/cloveric/tarobird-plugins/releases/download/future-v2.0.0/future-2.0.0.html",
+      downloadUrl: "https://github.com/swapxss/tarobird-plugins/releases/download/future-v2.0.0/future-2.0.0.html",
       compatibility: { minClientVersion: "99.0.0", runtimes: ["web-chromium"] },
     });
 
@@ -901,7 +901,7 @@ describe("PluginRegistry verified remote discovery, opt-in updates, and fail-clo
       name: "Weather",
       version: "1.0.0",
       html: htmlV1,
-      downloadUrl: "https://github.com/cloveric/tarobird-plugins/releases/download/weather-v1.0.0/weather-1.0.0.html",
+      downloadUrl: "https://github.com/swapxss/tarobird-plugins/releases/download/weather-v1.0.0/weather-1.0.0.html",
       capabilities: ["theme.read", "network.domains"],
       domains: ["api.open-meteo.com"],
       compatibility: { minClientVersion: "1.7.0", minHostVersion: "1.7.0", runtimes: ["web-chromium"] },
@@ -911,7 +911,7 @@ describe("PluginRegistry verified remote discovery, opt-in updates, and fail-clo
       name: "Weather",
       version: "1.1.0",
       html: htmlV2,
-      downloadUrl: "https://github.com/cloveric/tarobird-plugins/releases/download/weather-v1.1.0/weather-1.1.0.html",
+      downloadUrl: "https://github.com/swapxss/tarobird-plugins/releases/download/weather-v1.1.0/weather-1.1.0.html",
       capabilities: ["theme.read", "network.domains", "clipboard.write"],
       domains: ["api.open-meteo.com"],
       compatibility: { minClientVersion: "1.7.0", minHostVersion: "1.7.0", runtimes: ["web-chromium"] },
@@ -1030,7 +1030,7 @@ describe("scripts/official-plugin-catalog.mjs CLI", () => {
     cleanups.push(() => rm(dir, { recursive: true, force: true }));
     const sample = makeTestPluginEntry({
       id: "test.regular", name: "Regular", version: "1.0.0", html: "<p>OK</p>",
-      downloadUrl: "https://github.com/cloveric/tarobird-plugins/releases/download/sample-v1/sample.html",
+      downloadUrl: "https://github.com/swapxss/tarobird-plugins/releases/download/sample-v1/sample.html",
     });
     const wasm = {
       ...sample,
@@ -1038,7 +1038,7 @@ describe("scripts/official-plugin-catalog.mjs CLI", () => {
       compatibility: { minClientVersion: "2.0.0", minHostVersion: "2.0.0" },
     };
     const catalog = {
-      schemaVersion: 1, repository: "cloveric/tarobird-plugins", catalogVersion: 2,
+      schemaVersion: 1, repository: "swapxss/tarobird-plugins", catalogVersion: 2,
       publishedAt: "2026-01-01T00:00:00Z", entries: [sample, wasm],
     };
     const input = path.join(dir, "catalog.json");
@@ -1080,7 +1080,7 @@ describe("scripts/official-plugin-catalog.mjs CLI", () => {
             version: "1.0.0",
             description: "Sample built via CLI",
             icon: "sparkles",
-            source: { repository: "cloveric/tarobird-plugins", commit: "deadbeef" },
+            source: { repository: "swapxss/tarobird-plugins", commit: "deadbeef" },
             entry: "sample-1.0.0.html",
             platforms: ["desktop"],
             contributions: [{ kind: "side-panel", id: "main", title: "CLI Sample" }],
@@ -1090,7 +1090,7 @@ describe("scripts/official-plugin-catalog.mjs CLI", () => {
             official: true,
           },
           download: {
-            url: "https://github.com/cloveric/tarobird-plugins/releases/download/cli-sample-v1.0.0/sample-1.0.0.html",
+            url: "https://github.com/swapxss/tarobird-plugins/releases/download/cli-sample-v1.0.0/sample-1.0.0.html",
           },
         },
       ],
@@ -1233,7 +1233,7 @@ describe("local file installation", () => {
     const restored = new PluginRegistry({ storage, bundleStore });
     const entry = makeTestPluginEntry({
       id: manifest.id, version: "1.1.0", name: "Published", html: "<main>Published</main>",
-      downloadUrl: "https://github.com/cloveric/tarobird-plugins/releases/download/sample-v1.1.0/sample.html",
+      downloadUrl: "https://github.com/swapxss/tarobird-plugins/releases/download/sample-v1.1.0/sample.html",
     });
     const bundledLater = new PluginRegistry({ storage, bundleStore, catalog: [{ manifest: entry.manifest }] });
     await expect.poll(() => bundledLater.getPlugin(manifest.id)?.bundleHtml).toBe(html);
@@ -1262,7 +1262,7 @@ describe("local file installation", () => {
     await registry.installFilePackage(preview, options, verified);
     const published = makeTestPluginEntry({
       id: manifest.id, version: "1.0.0", name: "Sample", html,
-      downloadUrl: "https://github.com/cloveric/tarobird-plugins/releases/download/sample-v1.0.0/sample.html",
+      downloadUrl: "https://github.com/swapxss/tarobird-plugins/releases/download/sample-v1.0.0/sample.html",
     });
     registry.applyOfficialCatalogResponse({
       schemaVersion: 1, source: "remote", catalogVersion: 1, hostVersion: "1.7.0", hostCapabilities: [], entries: [published],

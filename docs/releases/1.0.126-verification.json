@@ -27,7 +27,7 @@
       "hostVersion": "0.1.471",
       "at": "2026-11-02T05:12:55.840841+00:00",
       "ci": {
-        "url": "https://github.com/cloveric/tarobot/actions/runs/41389222323",
+        "url": "https://github.com/swapxss/tarobot/actions/runs/41389222323",
         "sourceCommit": "e54dcc9ff089c2d54ce989bc4f5cced174d25500",
         "source": "passed",
         "native": "passed",
@@ -280,7 +280,7 @@
       "verified": true,
       "tag": "macos-tarobot-v1.0.126",
       "releaseId": 431092398,
-      "releaseUrl": "https://github.com/cloveric/tarobot/releases/tag/macos-tarobot-v1.0.126",
+      "releaseUrl": "https://github.com/swapxss/tarobot/releases/tag/macos-tarobot-v1.0.126",
       "downloadedUpdateSignatureVerified": true,
       "tagMatchesSource": true,
       "at": "2026-11-02T05:16:50.187891+00:00",
@@ -419,7 +419,7 @@
     },
     "android": {
       "tag": "android-tarobot-v1.0.126",
-      "releaseUrl": "https://github.com/cloveric/tarobot/releases/tag/android-tarobot-v1.0.126",
+      "releaseUrl": "https://github.com/swapxss/tarobot/releases/tag/android-tarobot-v1.0.126",
       "commit": "e54dcc9ff089c2d54ce989bc4f5cced174d25500",
       "tagResolvesToCommit": true,
       "assets": [

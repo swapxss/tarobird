@@ -19,7 +19,7 @@ await mkdir(output, { recursive: true });
 const locales = readmeLocaleArgs(process.argv.slice(2));
 const provenance = await captureProvenance(root), captures = [];
 const officialCatalog = !!process.env.TAROBOT_UPDATE_PUBLIC_KEY?.trim();
-const installIds = ['cloveric.weather', 'tarobird.calculator', 'tarobird.drawing-board'];
+const installIds = ['swapxss.weather', 'tarobird.calculator', 'tarobird.drawing-board'];
 const names = { zh: { host: '工作室 Mac', bot: '设计伙伴', chat: '发布准备' }, en: { host: 'Studio Mac', bot: 'Design partner', chat: 'Launch prep' }, ja: { host: 'スタジオ Mac', bot: 'デザインパートナー', chat: 'リリース準備' } };
 const browser = await chromium.launch({ headless: true });
 try {

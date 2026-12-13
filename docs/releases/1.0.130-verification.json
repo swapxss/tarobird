@@ -9,7 +9,7 @@
   ],
   "publication": {
     "mac": {
-      "url": "https://github.com/cloveric/tarobot/releases/tag/macos-tarobot-v1.0.130",
+      "url": "https://github.com/swapxss/tarobot/releases/tag/macos-tarobot-v1.0.130",
       "assets": [
         {
           "name": "TaroBot.app.tar.gz",
@@ -44,7 +44,7 @@
       ]
     },
     "windows": {
-      "url": "https://github.com/cloveric/tarobot/releases/tag/windows-preview-v1.0.130",
+      "url": "https://github.com/swapxss/tarobot/releases/tag/windows-preview-v1.0.130",
       "assets": [
         {
           "name": "TaroBot-1.0.130-windows-x64-setup.exe",
@@ -73,7 +73,7 @@
       "nativeWindowsExecution": false
     },
     "android": {
-      "url": "https://github.com/cloveric/tarobot/releases/tag/android-tarobot-v1.0.130",
+      "url": "https://github.com/swapxss/tarobot/releases/tag/android-tarobot-v1.0.130",
       "assets": [
         {
           "name": "SHA256SUMS",

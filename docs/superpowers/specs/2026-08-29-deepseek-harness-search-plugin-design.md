@@ -8,8 +8,8 @@ bot behavior.
 
 The finished system has two public GitHub projects:
 
-1. `cloveric/tarocub`, the Feishu/Lark-first agent gateway.
-2. `cloveric/deepseek-harness-web-search-plugin`, the standalone DeepSeek Harness
+1. `swapxss/tarocub`, the Feishu/Lark-first agent gateway.
+2. `swapxss/deepseek-harness-web-search-plugin`, the standalone DeepSeek Harness
    plugin and Search MCP distribution.
 
 Both repositories must be discoverable through the GitHub `dsh-plugin` topic.
@@ -44,7 +44,7 @@ so there is one maintained implementation rather than two hand-copied forks.
 The standalone repository name is:
 
 ```text
-cloveric/deepseek-harness-web-search-plugin
+swapxss/deepseek-harness-web-search-plugin
 ```
 
 The initial publication versions are:
@@ -65,13 +65,13 @@ ownership/name are confirmed.
 The recommended installation command is:
 
 ```bash
-dsh plugin --profile web add github:cloveric/deepseek-harness-web-search-plugin
+dsh plugin --profile web add github:swapxss/deepseek-harness-web-search-plugin
 ```
 
 The existing installation source remains valid for compatibility:
 
 ```bash
-dsh plugin --profile web add "github:cloveric/tarocub#path:deepseek-harness-plugin"
+dsh plugin --profile web add "github:swapxss/tarocub#path:deepseek-harness-plugin"
 ```
 
 Both sources contain the same canonical plugin files at release time. New

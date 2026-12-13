@@ -1,6 +1,6 @@
 # Host engine discovery and manual paths
 
-Issue [#34](https://github.com/cloveric/tarobird/issues/34) reports engines that
+Issue [#34](https://github.com/swapxss/tarobird/issues/34) reports engines that
 work in a terminal but disappear from the desktop Host catalog after restart.
 The missing search locations are confirmed in source and isolated fixtures;
 the reporter's exact installation and restart sequence remain unverified.

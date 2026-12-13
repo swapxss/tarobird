@@ -1,7 +1,7 @@
 # Android private test build — 2026-10-11
 
 Installable package: **TaroBot 0.1.373-test.1**, version code `2026101101`.
-Download from the private [Android test release](https://github.com/cloveric/tarobot/releases/tag/android-test-20261011.1).
+Download from the private [Android test release](https://github.com/swapxss/tarobot/releases/tag/android-test-20261011.1).
 This is a signed, non-debuggable test APK, not a Play Store release.
 
 ## Package and fixes

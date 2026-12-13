@@ -9,10 +9,10 @@ remains truthful and revocation is immediate.
 
 ## Packages and compatibility
 
-- [Mac Apple Silicon and CLI](https://github.com/cloveric/tarobot/releases/tag/macos-v1.0.86).
-- [Windows x64 and CLI](https://github.com/cloveric/tarobot/releases/tag/windows-v1.0.86).
-- [Android APK](https://github.com/cloveric/tarobot/releases/tag/android-v1.0.86).
-- Executable source: [87f9cd7](https://github.com/cloveric/tarobot/commit/87f9cd7705471e8044b709ce618da8a13368e445).
+- [Mac Apple Silicon and CLI](https://github.com/swapxss/tarobot/releases/tag/macos-v1.0.86).
+- [Windows x64 and CLI](https://github.com/swapxss/tarobot/releases/tag/windows-v1.0.86).
+- [Android APK](https://github.com/swapxss/tarobot/releases/tag/android-v1.0.86).
+- Executable source: [87f9cd7](https://github.com/swapxss/tarobot/commit/87f9cd7705471e8044b709ce618da8a13368e445).
 - App **1.0.86**, bundled host / standalone CLI **0.1.434**, bundled Node **24.14.0**.
 - Protocol **1**, network membership **2**, Hub schema **17**, accepted input schemas **1–17**.
 - Android version code **2026101704**, original signing certificate and Firebase
@@ -88,7 +88,7 @@ symlink. The Windows host now uses the already-verified canonical CLI bundle,
 and its installer is repackaged and re-signed before repeating the gate. The
 comparison is not relaxed to accept different bytes.
 
-[GitHub Source checks 39010280934](https://github.com/cloveric/tarobot/actions/runs/39010280934)
+[GitHub Source checks 39010280934](https://github.com/swapxss/tarobot/actions/runs/39010280934)
 did not start any steps: GitHub reported failed account payments or a spending
 limit requiring adjustment. Local passing results are not GitHub CI success.
 

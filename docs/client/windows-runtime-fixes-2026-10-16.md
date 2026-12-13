@@ -65,7 +65,7 @@ preservation, corrupt-config backup/recovery, read-only POSIX originals, persona
 backups, effort/permissions and concurrent-instance registry preservation. The
 adapter env suite applies the same contract to every env-write case.
 
-The GitHub native Windows job [38883213092](https://github.com/cloveric/tarobot/actions/runs/38883213092)
+The GitHub native Windows job [38883213092](https://github.com/swapxss/tarobot/actions/runs/38883213092)
 never started: GitHub reported failed account payments or a spending limit. No
 native Windows tests passed in that run. Wine cannot establish WebView2 GUI,
 Defender/WDAC, real Task Scheduler or physical-machine installer acceptance.

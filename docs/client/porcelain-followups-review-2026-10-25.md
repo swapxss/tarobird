@@ -1,6 +1,6 @@
 # Porcelain phone follow-ups: PR 62 review
 
-PR: <https://github.com/cloveric/tarobot/pull/62>.
+PR: <https://github.com/swapxss/tarobot/pull/62>.
 
 The change separates captioned user attachments from the text bubble, refines
 forwarded sources and long-image labels, simplifies phone inbox filters and

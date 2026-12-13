@@ -37,11 +37,11 @@ Apple accepted the complete verified IPA upload with no errors. Processing compl
 
 The build's non-exempt-encryption flag is false, based on the shipped client using OS TLS/Keychain/CryptoKit, signature verification and hashes, and document-preview decryption. This does not mean the App uses no cryptography. References: [Apple encryption declaration guidance](https://developer.apple.com/documentation/security/complying-with-encryption-export-regulations) and [BIS authentication/signature distinctions](https://media.bis.gov/learn-support/encryption-controls/cryptography-for-data-confidentiality).
 
-The installed local Mac App and production Host were not updated, replaced or restarted. After publication, the installed App still reports 1.0.97. Native visible-window widget containment remains open in [#60](https://github.com/cloveric/tarobot/issues/60), now also tracking default report templates and later page collaboration. Physical Windows/phone and Tailscale network checks remain separate.
+The installed local Mac App and production Host were not updated, replaced or restarted. After publication, the installed App still reports 1.0.97. Native visible-window widget containment remains open in [#60](https://github.com/swapxss/tarobot/issues/60), now also tracking default report templates and later page collaboration. Physical Windows/phone and Tailscale network checks remain separate.
 
 ## CI
 
-Both [Source checks](https://github.com/cloveric/tarobot/actions/runs/39728564833) and [Secret scanning](https://github.com/cloveric/tarobot/actions/runs/39728564843) did not start because GitHub reports failed account payments or the spending limit. Local checks do not make these CI jobs green.
+Both [Source checks](https://github.com/swapxss/tarobot/actions/runs/39728564833) and [Secret scanning](https://github.com/swapxss/tarobot/actions/runs/39728564843) did not start because GitHub reports failed account payments or the spending limit. Local checks do not make these CI jobs green.
 
 ## Artifacts
 
@@ -55,8 +55,8 @@ Both [Source checks](https://github.com/cloveric/tarobot/actions/runs/3972856483
 | TaroBot.app.tar.gz | 129454887 | ff2ee31ec91003183a950756f940927dfd8da31d6c238f67fe4f4a5c9513e14f |
 | TaroBot.app.tar.gz.sig | 424 | 45fcc2f1838396df831c210e4f8e519fd8b683a5e71cc24fb46166e24b59f585 |
 
-Published [Windows 1.0.98](https://github.com/cloveric/tarobot/releases/tag/windows-v1.0.98) and [Android 1.0.98](https://github.com/cloveric/tarobot/releases/tag/android-v1.0.98), each with CLI 0.1.446. All uploaded assets were downloaded again and matched local bytes, GitHub digests and `SHA256SUMS`. The downloaded Windows installer also passed pinned updater signature/version and manifest asset-URL checks. Both tags target the source commit above. These releases do not install or update the local Mac App.
+Published [Windows 1.0.98](https://github.com/swapxss/tarobot/releases/tag/windows-v1.0.98) and [Android 1.0.98](https://github.com/swapxss/tarobot/releases/tag/android-v1.0.98), each with CLI 0.1.446. All uploaded assets were downloaded again and matched local bytes, GitHub digests and `SHA256SUMS`. The downloaded Windows installer also passed pinned updater signature/version and manifest asset-URL checks. Both tags target the source commit above. These releases do not install or update the local Mac App.
 
-Published [macOS 1.0.98](https://github.com/cloveric/tarobot/releases/tag/macos-v1.0.98), including the notarized ARM64 DMG, signed updater archive/signature, `macos-latest.json`, `SHA256SUMS` and CLI 0.1.446. All six published files were downloaded again and matched local bytes, GitHub digests and the checksum manifest. The downloaded updater passes the pinned signature/version check, its manifest points to the verified GitHub asset, and the release tag identifies the source commit above.
+Published [macOS 1.0.98](https://github.com/swapxss/tarobot/releases/tag/macos-v1.0.98), including the notarized ARM64 DMG, signed updater archive/signature, `macos-latest.json`, `SHA256SUMS` and CLI 0.1.446. All six published files were downloaded again and matched local bytes, GitHub digests and the checksum manifest. The downloaded updater passes the pinned signature/version check, its manifest points to the verified GitHub asset, and the release tag identifies the source commit above.
 
 iOS 1.0.98 (1) is available to the invited internal TestFlight tester as recorded above. No public App Store submission or physical iPhone acceptance is claimed.

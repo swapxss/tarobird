@@ -3,7 +3,7 @@
 ## 范围
 
 Owner 要求补齐之前未完成的测试和 GitHub 推送。Windows Host 目录重定向修复已经在
-[b6c6c4c](https://github.com/cloveric/tarobot/commit/b6c6c4ce096b5a2d6e45f27f6726408983647044)
+[b6c6c4c](https://github.com/swapxss/tarobot/commit/b6c6c4ce096b5a2d6e45f27f6726408983647044)
 交付。本次处理它之前因外置盘 Git 权限和 WebKit 启动受阻而留在工作区的改动，保留原有产品边界。
 
 | 改动 | 说明与接口 |

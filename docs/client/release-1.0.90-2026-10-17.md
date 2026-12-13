@@ -29,7 +29,7 @@ pinned. This release does not migrate host identity, pairing or conversations.
 
 ## Verification and distribution
 
-Executable source: [7404554](https://github.com/cloveric/tarobot/commit/74045541e47461eb2f9188b5e9bc0f67c0e6185a).
+Executable source: [7404554](https://github.com/swapxss/tarobot/commit/74045541e47461eb2f9188b5e9bc0f67c0e6185a).
 The source/theme review is documented in [terminal themes](terminal-themes-2026-10-17.md).
 
 | Surface | Result | Boundary |
@@ -48,13 +48,13 @@ The source/theme review is documented in [terminal themes](terminal-themes-2026-
 
 The unchanged native updater installation flow, Android emulator upgrade,
 other providers and physical multi-host collaboration were not repeated.
-GitHub [Source checks 39043728246](https://github.com/cloveric/tarobot/actions/runs/39043728246)
+GitHub [Source checks 39043728246](https://github.com/swapxss/tarobot/actions/runs/39043728246)
 executed zero steps because of account billing/spending limits. Local test success
 does not represent a successful cloud run.
 
-- [Mac Apple Silicon and matching CLI](https://github.com/cloveric/tarobot/releases/tag/macos-v1.0.90)
-- [Windows x64 and matching CLI](https://github.com/cloveric/tarobot/releases/tag/windows-v1.0.90)
-- [Android](https://github.com/cloveric/tarobot/releases/tag/android-v1.0.90)
+- [Mac Apple Silicon and matching CLI](https://github.com/swapxss/tarobot/releases/tag/macos-v1.0.90)
+- [Windows x64 and matching CLI](https://github.com/swapxss/tarobot/releases/tag/windows-v1.0.90)
+- [Android](https://github.com/swapxss/tarobot/releases/tag/android-v1.0.90)
 - [Verification and artifact hashes](evidence/release-1.0.90-2026-10-17.json)
 
 The published assets are downloaded again and compared with local verified bytes,

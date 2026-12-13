@@ -1,6 +1,6 @@
 # TaroBot 1.0.118 release verification
 
-Published source: [`05a50abdc994bf61d0f776754056fd1d5455e0ce`](https://github.com/cloveric/tarobot/commit/05a50abdc994bf61d0f776754056fd1d5455e0ce).
+Published source: [`05a50abdc994bf61d0f776754056fd1d5455e0ce`](https://github.com/swapxss/tarobot/commit/05a50abdc994bf61d0f776754056fd1d5455e0ce).
 App 1.0.118 / Host and standalone CLI 0.1.463; wire protocol 1;
 Hub schema 22, supported upgrade input range 1–22. Android versionCode
 2026102801; iOS build 1. Every package below is bound to this source.
@@ -11,9 +11,9 @@ cover the revisions since 1.0.117 and the fixes found with Claude Opus 5.5.
 
 | Platform | Verified availability |
 |---|---|
-| macOS arm64 | [GitHub Release](https://github.com/cloveric/tarobot/releases/tag/macos-v1.0.118), Developer ID signed, notarized/stapled DMG and signed updater archive |
-| Windows x64 | [GitHub Release](https://github.com/cloveric/tarobot/releases/tag/windows-v1.0.118), installer plus signed updater manifest |
-| Android | [GitHub Release](https://github.com/cloveric/tarobot/releases/tag/android-v1.0.118), release APK with continuous signing certificate |
+| macOS arm64 | [GitHub Release](https://github.com/swapxss/tarobot/releases/tag/macos-v1.0.118), Developer ID signed, notarized/stapled DMG and signed updater archive |
+| Windows x64 | [GitHub Release](https://github.com/swapxss/tarobot/releases/tag/windows-v1.0.118), installer plus signed updater manifest |
+| Android | [GitHub Release](https://github.com/swapxss/tarobot/releases/tag/android-v1.0.118), release APK with continuous signing certificate |
 | iOS | TestFlight 1.0.118 (1), Apple VALID, internal group assigned and IN_BETA_TESTING; Chinese and English test notes read back |
 | Headless CLI | `tarobot-0.1.463.tgz`, identical archive attached to the three GitHub releases |
 
@@ -59,8 +59,8 @@ The App Store listing and external beta review were not submitted or changed.
 ## Remaining acceptance boundaries
 
 GitHub Actions did not start for the source commit because of the account's
-payment/spending limit: [source checks](https://github.com/cloveric/tarobot/actions/runs/40620665164)
-and [secret scanning](https://github.com/cloveric/tarobot/actions/runs/40620665106)
+payment/spending limit: [source checks](https://github.com/swapxss/tarobot/actions/runs/40620665164)
+and [secret scanning](https://github.com/swapxss/tarobot/actions/runs/40620665106)
 each ran zero steps. These failures are infrastructure blockers, not CI passes.
 Local required checks above were completed independently.
 

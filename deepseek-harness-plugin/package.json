@@ -33,13 +33,13 @@
     "CONTRIBUTING.md",
     "LICENSE"
   ],
-  "homepage": "https://github.com/cloveric/deepseek-harness-web-search-plugin#readme",
+  "homepage": "https://github.com/swapxss/deepseek-harness-web-search-plugin#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/cloveric/deepseek-harness-web-search-plugin.git"
+    "url": "git+https://github.com/swapxss/deepseek-harness-web-search-plugin.git"
   },
   "bugs": {
-    "url": "https://github.com/cloveric/deepseek-harness-web-search-plugin/issues"
+    "url": "https://github.com/swapxss/deepseek-harness-web-search-plugin/issues"
   },
   "keywords": [
     "dsh-plugin",

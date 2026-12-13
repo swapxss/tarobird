@@ -1,6 +1,6 @@
 # Android, macOS and Windows 1.0.66 — 2026-10-13
 
-[Download all three installers](https://github.com/cloveric/tarobot/releases/tag/v0.1.417-test.1).
+[Download all three installers](https://github.com/swapxss/tarobot/releases/tag/v0.1.417-test.1).
 
 Packages all changes after 1.0.65: independent conversation avatars and a visible
 phone editor, whole-folder reordering, file-type icons, file-manager reveal,

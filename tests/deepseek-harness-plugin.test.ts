@@ -94,7 +94,7 @@ describe("DeepSeek Harness plugin bundle", () => {
     expect(command.name).toBe("tarocub");
     await expect(command.handler({ rawInput: "" })).resolves.toMatchObject({
       kind: "success",
-      text: expect.stringMatching(/github\.com\/cloveric\/tarocub/i),
+      text: expect.stringMatching(/github\.com\/swapxss\/tarocub/i),
     });
     await expect(command.handler({ rawInput: "unexpected" })).resolves.toMatchObject({
       kind: "error",
@@ -113,7 +113,7 @@ describe("DeepSeek Harness plugin bundle", () => {
     ]);
 
     for (const readme of [english, chinese]) {
-      expect(readme).toContain("github:cloveric/deepseek-harness-web-search-plugin");
+      expect(readme).toContain("github:swapxss/deepseek-harness-web-search-plugin");
       expect(readme).toContain("DeepSeek Harness Web Search");
       expect(readme).toContain("web_search");
       expect(readme).toContain("web_extract");

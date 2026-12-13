@@ -13,7 +13,7 @@ const execute = promisify(execFile);
 const signer = path.resolve("client/node_modules/@tauri-apps/cli/tauri.js");
 const version = "1.2.3";
 const basename = "TaroBot 1.2.3_x64-setup.exe";
-const repository = "cloveric/tarobot";
+const repository = "swapxss/tarobot";
 const assetUrl = `https://api.github.com/repos/${repository}/releases/assets/123456789`;
 let directory: string;
 let signedInstaller: string;
@@ -114,7 +114,7 @@ describe("Windows updater bundle", () => {
       checksumFile: path.join(outputDir, "SHA256SUMS"),
       version,
       tag: "windows-tarobot-v1.2.3",
-      repository: "cloveric/tarobot",
+      repository: "swapxss/tarobot",
     });
     const signature = await readFile(`${installer}.sig`, "utf8");
     const manifestBytes = await readFile(result.manifestFile);
@@ -223,14 +223,14 @@ describe("Windows updater bundle", () => {
 
   it.each([
     undefined,
-    "https://github.com/cloveric/tarobot/releases/download/windows-tarobot-v1.2.3/installer.exe",
+    "https://github.com/swapxss/tarobot/releases/download/windows-tarobot-v1.2.3/installer.exe",
     "https://api.github.com/repos/someone/else/releases/assets/123",
-    "http://api.github.com/repos/cloveric/tarobot/releases/assets/123",
-    "https://api.github.com/repos/cloveric/tarobot/releases/assets/0",
-    "https://api.github.com/repos/cloveric/tarobot/releases/assets/123?token=secret",
-    "https://api.github.com/repos/cloveric/tarobot/releases/assets/123#fragment",
-    "https://token@api.github.com/repos/cloveric/tarobot/releases/assets/123",
-    "https://api.github.com/repos/cloveric/tarobot/releases/assets/123/",
+    "http://api.github.com/repos/swapxss/tarobot/releases/assets/123",
+    "https://api.github.com/repos/swapxss/tarobot/releases/assets/0",
+    "https://api.github.com/repos/swapxss/tarobot/releases/assets/123?token=secret",
+    "https://api.github.com/repos/swapxss/tarobot/releases/assets/123#fragment",
+    "https://token@api.github.com/repos/swapxss/tarobot/releases/assets/123",
+    "https://api.github.com/repos/swapxss/tarobot/releases/assets/123/",
   ])("rejects an asset URL outside the repository's authenticated GitHub asset API: %s", async (unsafeUrl) => {
     await expect(createWindowsUpdateBundle(options({ assetUrl: unsafeUrl }))).rejects.toThrow(/asset.*url/i);
   });

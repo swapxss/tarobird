@@ -6,13 +6,13 @@ standalone CLI are all **1.1.0**. Host protocol is 1; supported Hub schema is
 
 ## Published artifacts
 
-- [macOS and CLI](https://github.com/cloveric/tarobot/releases/tag/macos-tarobot-v1.1.0): Developer ID signed, Apple notarization
+- [macOS and CLI](https://github.com/swapxss/tarobot/releases/tag/macos-tarobot-v1.1.0): Developer ID signed, Apple notarization
   accepted, stapled, with a signed update manifest.
-- [Windows installation preview](https://github.com/cloveric/tarobot/releases/tag/windows-preview-v1.1.0): manual installation
+- [Windows installation preview](https://github.com/swapxss/tarobot/releases/tag/windows-preview-v1.1.0): manual installation
   prerelease. Update signature verified; no automatic-update manifest and no
   Authenticode signature. Native installation, migration and uninstall are not
   claimed as accepted.
-- [Android](https://github.com/cloveric/tarobot/releases/tag/android-tarobot-v1.1.0): signed APK, same signer as the previous
+- [Android](https://github.com/swapxss/tarobot/releases/tag/android-tarobot-v1.1.0): signed APK, same signer as the previous
   release, APK v2 signature and zip alignment verified.
 - iOS 1.1.0 (1): Apple processing `VALID`, existing internal TestFlight group
   assigned, `IN_BETA_TESTING`, Chinese and English test notes read back. Existing
@@ -74,8 +74,8 @@ TaroBird. The `tarobird` command and retained `tarobot` alias use the same Host.
   excluded as requested.
 
 GitHub Actions did **not run** because of billing/spending-limit restrictions:
-[Source checks](https://github.com/cloveric/tarobot/actions/runs/41840467936),
-[secret scanning](https://github.com/cloveric/tarobot/actions/runs/41840467960).
+[Source checks](https://github.com/swapxss/tarobot/actions/runs/41840467936),
+[secret scanning](https://github.com/swapxss/tarobot/actions/runs/41840467960).
 The three jobs had zero steps and billing annotations. This is not a CI pass.
 
 ## Release privacy and retention

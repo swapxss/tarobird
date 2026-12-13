@@ -31,7 +31,7 @@ Agent Bus, cross-host commands, queue policy and permissions are unchanged.
 App **1.0.89**, host/CLI **0.1.437**, bundled Node **24.14.0**, protocol **1**,
 network membership **2**, Hub schema **17**, accepted input schemas **1–17**.
 Android versionCode **2026101707** retains package ID and original signer.
-Source: [0fc91ba](https://github.com/cloveric/tarobot/commit/0fc91bacd5d31b97466f8be165e46aa21c839534).
+Source: [0fc91ba](https://github.com/swapxss/tarobot/commit/0fc91bacd5d31b97466f8be165e46aa21c839534).
 Later documentation-only commits are separate from these executable bytes.
 
 ## Verification
@@ -61,15 +61,15 @@ DSH live compatibility was checked during its feature work; this packaging pass
 did not repeat other providers or physical two-host collaboration. Tests were
 not weakened for packaging.
 
-[Source checks 39038124613](https://github.com/cloveric/tarobot/actions/runs/39038124613)
+[Source checks 39038124613](https://github.com/swapxss/tarobot/actions/runs/39038124613)
 executed zero steps: GitHub blocked both jobs due to account payments/spending
 limit. Local checks are recorded separately and are not cloud CI success.
 
 ## Distribution and local Mac
 
-- [Mac Apple Silicon and CLI](https://github.com/cloveric/tarobot/releases/tag/macos-v1.0.89)
-- [Windows x64 and CLI](https://github.com/cloveric/tarobot/releases/tag/windows-v1.0.89)
-- [Android](https://github.com/cloveric/tarobot/releases/tag/android-v1.0.89)
+- [Mac Apple Silicon and CLI](https://github.com/swapxss/tarobot/releases/tag/macos-v1.0.89)
+- [Windows x64 and CLI](https://github.com/swapxss/tarobot/releases/tag/windows-v1.0.89)
+- [Android](https://github.com/swapxss/tarobot/releases/tag/android-v1.0.89)
 - [Machine-readable verification and hashes](evidence/release-1.0.89-2026-10-17.json)
 
 All three release asset sets are downloaded again and compared against GitHub's

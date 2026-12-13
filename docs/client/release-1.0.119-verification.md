@@ -1,6 +1,6 @@
 # TaroBot 1.0.119 release verification
 
-Frozen source: [`022868b5baea02bafbb90e8b061e68b79fcf8e3a`](https://github.com/cloveric/tarobot/commit/022868b5baea02bafbb90e8b061e68b79fcf8e3a).
+Frozen source: [`022868b5baea02bafbb90e8b061e68b79fcf8e3a`](https://github.com/swapxss/tarobot/commit/022868b5baea02bafbb90e8b061e68b79fcf8e3a).
 App 1.0.119; Host and standalone CLI 0.1.464; protocol 1;
 Hub schema 22, supported upgrade input range 1–22. Android versionCode
 2026102901; iOS build 1. All native Apps use `com.tarobot.client`.
@@ -9,9 +9,9 @@ Hub schema 22, supported upgrade input range 1–22. Android versionCode
 
 | Platform | Verified availability |
 |---|---|
-| macOS arm64 | [GitHub Release](https://github.com/cloveric/tarobot/releases/tag/macos-tarobot-v1.0.119), Developer ID signed, App and DMG notarized/stapled; signed updater archive |
-| Windows x64 | [GitHub Release](https://github.com/cloveric/tarobot/releases/tag/windows-tarobot-v1.0.119), installer and signed updater manifest |
-| Android | [GitHub Release](https://github.com/cloveric/tarobot/releases/tag/android-tarobot-v1.0.119), signed new-package APK |
+| macOS arm64 | [GitHub Release](https://github.com/swapxss/tarobot/releases/tag/macos-tarobot-v1.0.119), Developer ID signed, App and DMG notarized/stapled; signed updater archive |
+| Windows x64 | [GitHub Release](https://github.com/swapxss/tarobot/releases/tag/windows-tarobot-v1.0.119), installer and signed updater manifest |
+| Android | [GitHub Release](https://github.com/swapxss/tarobot/releases/tag/android-tarobot-v1.0.119), signed new-package APK |
 | iOS | New TaroBot TestFlight record, 1.0.119 (1), VALID and IN_BETA_TESTING, original internal owner only |
 | CLI | Identical `tarobot-0.1.464.tgz` attached to all three GitHub releases; no npm publication |
 
@@ -53,8 +53,8 @@ attempts remain archived; their results are not counted as passes.
 
 ## Remote CI
 
-- [Secret scanning](https://github.com/cloveric/tarobot/actions/runs/40754349321): completed, success.
-- [Source checks](https://github.com/cloveric/tarobot/actions/runs/40754349144): completed, success.
+- [Secret scanning](https://github.com/swapxss/tarobot/actions/runs/40754349321): completed, success.
+- [Source checks](https://github.com/swapxss/tarobot/actions/runs/40754349144): completed, success.
 
 ## Local Mac installation
 

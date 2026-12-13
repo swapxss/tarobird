@@ -1,6 +1,6 @@
 # #93 验收清单逐项映射
 
-本表按 [#93](https://github.com/cloveric/tarobot/issues/93) 2026-10-30 正文末尾 **28 项**的原顺序整理。需求快照为外部实验目录中的 `ISSUE-93.md`，不是只按布局原型验收。实现说明见[工作台接入记录](../conversation-workbench-2026-10-30.md)，有界数值摘要见 [acceptance-summary.json](acceptance-summary.json)。
+本表按 [#93](https://github.com/swapxss/tarobot/issues/93) 2026-10-30 正文末尾 **28 项**的原顺序整理。需求快照为外部实验目录中的 `ISSUE-93.md`，不是只按布局原型验收。实现说明见[工作台接入记录](../conversation-workbench-2026-10-30.md)，有界数值摘要见 [acceptance-summary.json](acceptance-summary.json)。
 
 **当前为“已实现，完整验收未完成”，不关闭 #93。** 下表的“已验证”只覆盖该列写明的环境与操作；没有将单测、浏览器 viewport、测试桩或开发 Electron 运行折算为手机真机、Windows 或正式安装包通过。没有发版或更新用户安装版。
 

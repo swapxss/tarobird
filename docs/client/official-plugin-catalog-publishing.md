@@ -1,6 +1,6 @@
 # Official Plugin Catalog Publishing Runbook
 
-TaroBird discovers newly published official plugins and official plugin updates from [`cloveric/tarobird-plugins`](https://github.com/cloveric/tarobird-plugins) without requiring a new TaroBird App release.
+TaroBird discovers newly published official plugins and official plugin updates from [`swapxss/tarobird-plugins`](https://github.com/swapxss/tarobird-plugins) without requiring a new TaroBird App release.
 
 This document defines the signed catalog contract, signing key reuse, compatibility metadata, failure behavior, and maintainer publishing steps.
 
@@ -8,14 +8,14 @@ This document defines the signed catalog contract, signing key reuse, compatibil
 
 ## 1. Release Locations & Assets
 
-- **Plugin release assets**: Each official plugin publishes a stable GitHub Release in `cloveric/tarobird-plugins` (for example `weather-v1.0.0`) containing its built standalone HTML artifact (e.g., `weather-1.0.0.html`).
-- **Signed catalog release**: Tag `official-catalog-v1` in `cloveric/tarobird-plugins` hosts two assets:
+- **Plugin release assets**: Each official plugin publishes a stable GitHub Release in `swapxss/tarobird-plugins` (for example `weather-v1.0.0`) containing its built standalone HTML artifact (e.g., `weather-1.0.0.html`).
+- **Signed catalog release**: Tag `official-catalog-v1` in `swapxss/tarobird-plugins` hosts two assets:
   - `official-catalog.v1.json`:
-    `https://github.com/cloveric/tarobird-plugins/releases/download/official-catalog-v1/official-catalog.v1.json`
+    `https://github.com/swapxss/tarobird-plugins/releases/download/official-catalog-v1/official-catalog.v1.json`
   - `official-catalog.v1.json.sig`:
-    `https://github.com/cloveric/tarobird-plugins/releases/download/official-catalog-v1/official-catalog.v1.json.sig`
+    `https://github.com/swapxss/tarobird-plugins/releases/download/official-catalog-v1/official-catalog.v1.json.sig`
 
-All catalog and plugin download URLs are restricted by the Host to `https://github.com/cloveric/tarobird-plugins/releases/download/...` and GitHub's official release asset redirect origins (`https://release-assets.githubusercontent.com`, `https://objects.githubusercontent.com`).
+All catalog and plugin download URLs are restricted by the Host to `https://github.com/swapxss/tarobird-plugins/releases/download/...` and GitHub's official release asset redirect origins (`https://release-assets.githubusercontent.com`, `https://objects.githubusercontent.com`).
 
 ---
 
@@ -26,7 +26,7 @@ All catalog and plugin download URLs are restricted by the Host to `https://gith
   "schemaVersion": 1,
   "catalogVersion": 2,
   "publishedAt": "2026-12-02T12:00:00Z",
-  "repository": "cloveric/tarobird-plugins",
+  "repository": "swapxss/tarobird-plugins",
   "entries": [
     {
       "manifest": {
@@ -39,7 +39,7 @@ All catalog and plugin download URLs are restricted by the Host to `https://gith
         "descriptionZh": "轻量级天气侧边栏。",
         "icon": "sparkles",
         "source": {
-          "repository": "cloveric/tarobird-plugins",
+          "repository": "swapxss/tarobird-plugins",
           "commit": "abcdef123456"
         },
         "artifact": {
@@ -63,7 +63,7 @@ All catalog and plugin download URLs are restricted by the Host to `https://gith
         "official": true
       },
       "download": {
-        "url": "https://github.com/cloveric/tarobird-plugins/releases/download/weather-v1.1.0/weather-1.1.0.html"
+        "url": "https://github.com/swapxss/tarobird-plugins/releases/download/weather-v1.1.0/weather-1.1.0.html"
       },
       "compatibility": {
         "minClientVersion": "1.7.0",
@@ -109,13 +109,13 @@ Both Tauri's base64-encoded minisign `.sig` format and standard 4-line raw `mini
 
 ## 4. Maintainer Publishing Steps
 
-The companion publisher tooling and catalog spec live in `cloveric/tarobird-plugins` (`catalog/official-catalog.spec.json`, `catalog/official-catalog.v1.json`, `scripts/official-catalog.mjs`, and `catalog/README.md`). In this repository, `scripts/official-plugin-catalog.mjs` loads the compiled Host schema (`dist/src/client-protocol/plugin-catalog.js`), URL allowlist, and minisign verifier directly so preflight checks share the exact Host rules (run `npm run build` first).
+The companion publisher tooling and catalog spec live in `swapxss/tarobird-plugins` (`catalog/official-catalog.spec.json`, `catalog/official-catalog.v1.json`, `scripts/official-catalog.mjs`, and `catalog/README.md`). In this repository, `scripts/official-plugin-catalog.mjs` loads the compiled Host schema (`dist/src/client-protocol/plugin-catalog.js`), URL allowlist, and minisign verifier directly so preflight checks share the exact Host rules (run `npm run build` first).
 
-1. **Publish the plugin release** in `cloveric/tarobird-plugins` (for example tag `weather-v1.1.0` with asset `weather-1.1.0.html`).
-2. **Update `catalog/official-catalog.spec.json`** in `cloveric/tarobird-plugins` with the new or bumped plugin entry (increment `catalogVersion`, point `download.url` to the stable release asset URL, and set `compatibility` bounds if needed).
+1. **Publish the plugin release** in `swapxss/tarobird-plugins` (for example tag `weather-v1.1.0` with asset `weather-1.1.0.html`).
+2. **Update `catalog/official-catalog.spec.json`** in `swapxss/tarobird-plugins` with the new or bumped plugin entry (increment `catalogVersion`, point `download.url` to the stable release asset URL, and set `compatibility` bounds if needed).
 3. **Build and preflight-check the catalog JSON** (computes & checks exact `sizeBytes` and `SHA-256` from built HTML artifacts and validates with the exact Host schema):
    ```bash
-   # In cloveric/tarobird-plugins:
+   # In swapxss/tarobird-plugins:
    npm run build:catalog && npm run verify:catalog
 
    # Or using this repository's compiled Host schema:
@@ -142,7 +142,7 @@ The companion publisher tooling and catalog spec live in `cloveric/tarobird-plug
      --sig official-catalog.v1.json.sig \
      --pubkey-file path/to/update-config.json
    ```
-7. **Upload** `official-catalog.v1.json` and `official-catalog.v1.json.sig` to the `official-catalog-v1` GitHub Release in `cloveric/tarobird-plugins`.
+7. **Upload** `official-catalog.v1.json` and `official-catalog.v1.json.sig` to the `official-catalog-v1` GitHub Release in `swapxss/tarobird-plugins`.
 
 ---
 

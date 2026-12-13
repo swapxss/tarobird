@@ -53,7 +53,7 @@ provider/account acceptance pass.
 
 ## Release evidence
 
-[Download Windows 1.0.63](https://github.com/cloveric/tarobot/releases/tag/v0.1.415-windows-test.2).
+[Download Windows 1.0.63](https://github.com/swapxss/tarobot/releases/tag/v0.1.415-windows-test.2).
 
 - Full source regression: **2940 passed, 1 skipped** (macOS). The final Windows
   process-tree termination adjustment then passed its **15** focused checks.
@@ -68,7 +68,7 @@ provider/account acceptance pass.
   standard Windows system libraries. No Mac Node binary is bundled.
 - Installer: `TaroBot-1.0.63-windows-x64-setup.exe`, **94,858,846 bytes**.
   SHA-256: `2f85d0c87fe813d15a2c9ee4f7f2d9e0a22375f739c199da9e12c369c7699a05`.
-- [Windows native CI run](https://github.com/cloveric/tarobot/actions/runs/38357102528)
+- [Windows native CI run](https://github.com/swapxss/tarobot/actions/runs/38357102528)
   **did not start**: GitHub rejected it because recent account payments failed or
   the spending limit needs increasing. Zero job steps ran. Target-OS host smoke,
   NSIS install/upgrade/uninstall, camera/microphone/notifications and real model

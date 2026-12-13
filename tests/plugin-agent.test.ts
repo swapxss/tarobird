@@ -60,7 +60,7 @@ describe("plugin.agent manifest & sandbox runtime capability gating", () => {
       name: "TaroBird Arcade",
       version: "0.8.0",
       description: "Live WASM arcade cabinet with Bot 2P co-op.",
-      source: { repository: "cloveric/tarobird-arcade", commit: "0123456789abcdef" },
+      source: { repository: "swapxss/tarobird-arcade", commit: "0123456789abcdef" },
       artifact: { sha256: "a".repeat(64), sizeBytes: 12345 },
       entry: "index.html",
       platforms: ["desktop"],

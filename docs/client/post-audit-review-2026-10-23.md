@@ -64,8 +64,8 @@ Retained side conversations remain subject to the engine's capabilities and
 the per-Bot handle limit/lease. Browser tests and synthetic engine fixtures do
 not establish every provider's live behavior or physical-device performance.
 
-Tailscale issues [53](https://github.com/cloveric/tarobot/issues/53) and
-[59](https://github.com/cloveric/tarobot/issues/59) track the outstanding physical
+Tailscale issues [53](https://github.com/swapxss/tarobot/issues/53) and
+[59](https://github.com/swapxss/tarobot/issues/59) track the outstanding physical
 network matrix. The current Mac reports Tailscale NeedsLogin. Already paired
 devices use their trusted reachable routes without another scan; tailnet
 membership alone does not grant TaroBot membership. Cellular handover,

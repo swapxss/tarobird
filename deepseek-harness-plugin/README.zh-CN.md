@@ -2,14 +2,14 @@
 
 英文名称：**DeepSeek Harness Web Search Plugin**
 
-[![CI](https://github.com/cloveric/deepseek-harness-web-search-plugin/actions/workflows/ci.yml/badge.svg)](https://github.com/cloveric/deepseek-harness-web-search-plugin/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/cloveric/deepseek-harness-web-search-plugin)](https://github.com/cloveric/deepseek-harness-web-search-plugin/releases)
+[![CI](https://github.com/swapxss/deepseek-harness-web-search-plugin/actions/workflows/ci.yml/badge.svg)](https://github.com/swapxss/deepseek-harness-web-search-plugin/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/swapxss/deepseek-harness-web-search-plugin)](https://github.com/swapxss/deepseek-harness-web-search-plugin/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0f766e.svg)](./LICENSE)
 [![DeepSeek Harness](https://img.shields.io/badge/DeepSeek%20Harness-%E5%8E%9F%E7%94%9F%E6%8F%92%E4%BB%B6-f97316.svg)](https://github.com/topics/dsh-plugin)
 
 **把带来源链的 Brave + Tavily 实时网页搜索和 URL 正文抽取，作为 DeepSeek Harness 原生插件直接安装。**
 
-[English](./README.md) · [TaroCub](https://github.com/cloveric/tarocub) · [安全说明](./SECURITY.md) · [Releases](https://github.com/cloveric/deepseek-harness-web-search-plugin/releases)
+[English](./README.md) · [TaroCub](https://github.com/swapxss/tarocub) · [安全说明](./SECURITY.md) · [Releases](https://github.com/swapxss/deepseek-harness-web-search-plugin/releases)
 
 这个插件向 Harness 的 `web` profile 安装一个原生 bundle，提供：
 
@@ -59,7 +59,7 @@ DeepSeek Harness web profile
 - 至少一个 Brave 或 Tavily key，才能使用对应供应商工具。
 
 ```bash
-dsh plugin --profile web add github:cloveric/deepseek-harness-web-search-plugin
+dsh plugin --profile web add github:swapxss/deepseek-harness-web-search-plugin
 ```
 
 安装后重启 Harness。安装成功不等于供应商密钥已配置，也不会创建飞书/Lark应用或启动 TaroCub。
@@ -108,7 +108,7 @@ dsh plugin --profile web remove deepseek-harness-web-search-plugin
 
 ## 与 TaroCub 的关系
 
-[TaroCub](https://github.com/cloveric/tarocub) 是另一个独立的、以飞书/Lark 为主平台的本地 agent 网关。它管理的 DeepSeek Host 会链接同一个 `web` profile。
+[TaroCub](https://github.com/swapxss/tarocub) 是另一个独立的、以飞书/Lark 为主平台的本地 agent 网关。它管理的 DeepSeek Host 会链接同一个 `web` profile。
 
 - 安装当前插件后，TaroCub 会校验 capability marker、bundle 入口和 Harness patch 中的实际注册，再让插件接管 `mcp-cctb-search`。
 - 迁移期间，TaroCub 仍会识别已安装的 `tarocub-deepseek-harness-plugin`。
@@ -124,7 +124,7 @@ dsh plugin --profile web remove deepseek-harness-web-search-plugin
 
 ```bash
 dsh plugin --profile web remove tarocub-deepseek-harness-plugin
-dsh plugin --profile web add github:cloveric/deepseek-harness-web-search-plugin
+dsh plugin --profile web add github:swapxss/deepseek-harness-web-search-plugin
 dsh --profile web --dump-config | grep -c "id: mcp-cctb-search"
 ```
 
@@ -133,7 +133,7 @@ dsh --profile web --dump-config | grep -c "id: mcp-cctb-search"
 唯一维护源仍可从 TaroCub 的插件子目录安装：
 
 ```bash
-dsh plugin --profile web add "github:cloveric/tarocub#path:deepseek-harness-plugin"
+dsh plugin --profile web add "github:swapxss/tarocub#path:deepseek-harness-plugin"
 ```
 
 ## 故障排查
@@ -158,7 +158,7 @@ npm ci
 npm run verify
 ```
 
-唯一维护源位于 [TaroCub](https://github.com/cloveric/tarocub) 的 `deepseek-harness-plugin/`，再通过 `git subtree` 发布到本仓库。详见 [CONTRIBUTING.md](./CONTRIBUTING.md)。
+唯一维护源位于 [TaroCub](https://github.com/swapxss/tarocub) 的 `deepseek-harness-plugin/`，再通过 `git subtree` 发布到本仓库。详见 [CONTRIBUTING.md](./CONTRIBUTING.md)。
 
 ## 许可证
 

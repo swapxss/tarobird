@@ -9,8 +9,8 @@ upgrade before they gain this update path.
 
 ## Release and compatibility
 
-- [Mac release and SHA-256 checksums](https://github.com/cloveric/tarobot/releases/tag/macos-v1.0.85).
-- Executable source: [de9f454](https://github.com/cloveric/tarobot/commit/de9f454768802e97ba67a40a6d1e51312c8bc8ab).
+- [Mac release and SHA-256 checksums](https://github.com/swapxss/tarobot/releases/tag/macos-v1.0.85).
+- Executable source: [de9f454](https://github.com/swapxss/tarobot/commit/de9f454768802e97ba67a40a6d1e51312c8bc8ab).
 - Mac App **1.0.85**, Apple Silicon; bundled host and standalone CLI **0.1.433**, from the same source revision.
 - Windows and Android downloads remain **1.0.84**; this release does not claim new builds or device acceptance for those platforms.
 - Protocol **1**, network membership **2**, Hub schema **17**, supported input schemas **1–17**.
@@ -73,7 +73,7 @@ Production GitHub OAuth authorization has not been performed. The old production
 Mac requires the one-time bootstrap, prepared to wait for this active Bot turn
 before switching; its later activation receipt is separate from release evidence.
 
-Cloud [Source checks run 38992518334](https://github.com/cloveric/tarobot/actions/runs/38992518334)
+Cloud [Source checks run 38992518334](https://github.com/swapxss/tarobot/actions/runs/38992518334)
 did **not start**: GitHub reports failed account payments or a spending limit
 that needs increasing. The new Mac workflow has not run in GitHub Actions;
 local build/test/publication results are not cloud CI success.

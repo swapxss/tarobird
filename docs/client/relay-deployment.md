@@ -78,7 +78,7 @@ For a new relay, choose one of these screen transport modes:
 All qualities use the same **UDP boost (experimental)** checkbox, off by default.
 Compatible endpoints can negotiate UDP at 720p/1080p. 2K and Up to 3K also need
 the separate HD UDP media capability on both the Host and viewer
-([#307](https://github.com/cloveric/tarobird/pull/307)). Those qualities use
+([#307](https://github.com/swapxss/tarobird/pull/307)). Those qualities use
 H.264 over TCP when either endpoint lacks that capability or UDP fails.
 
 With neither a transport flag nor `relay.screenUdp`, apply first checks the

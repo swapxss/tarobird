@@ -18,7 +18,7 @@
   "localInstallStatus": "installed runtime/model/version/window/direct Host connection and two actual authoring paths verified; installed PPT fullscreen remains open",
   "publication": {
     "mac": {
-      "url": "https://github.com/cloveric/tarobot/releases/tag/macos-tarobot-v1.0.128",
+      "url": "https://github.com/swapxss/tarobot/releases/tag/macos-tarobot-v1.0.128",
       "releaseId": 432625628,
       "tagMatchesSource": true,
       "downloadedUpdateSignatureVerified": true,
@@ -68,7 +68,7 @@
       ]
     },
     "android": {
-      "url": "https://github.com/cloveric/tarobot/releases/tag/android-tarobot-v1.0.128",
+      "url": "https://github.com/swapxss/tarobot/releases/tag/android-tarobot-v1.0.128",
       "tagMatchesSource": true,
       "assets": [
         {
@@ -256,14 +256,14 @@
             "name": "Secret scanning",
             "status": "completed",
             "conclusion": "failure",
-            "url": "https://github.com/cloveric/tarobot/actions/runs/41628539577"
+            "url": "https://github.com/swapxss/tarobot/actions/runs/41628539577"
           },
           {
             "id": 41628539519,
             "name": "Source checks",
             "status": "completed",
             "conclusion": "failure",
-            "url": "https://github.com/cloveric/tarobot/actions/runs/41628539519"
+            "url": "https://github.com/swapxss/tarobot/actions/runs/41628539519"
           }
         ],
         "jobs": [

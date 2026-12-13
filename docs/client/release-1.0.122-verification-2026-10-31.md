@@ -16,7 +16,7 @@ This release includes the Electron migration and follow-up Kimi/DeepSeek/Opus re
 
 ## Mac publication
 
-[Mac release](https://github.com/cloveric/tarobot/releases/tag/macos-tarobot-v1.0.122). Every uploaded file was downloaded again; byte counts, SHA-256, tag/source and update signature matched.
+[Mac release](https://github.com/swapxss/tarobot/releases/tag/macos-tarobot-v1.0.122). Every uploaded file was downloaded again; byte counts, SHA-256, tag/source and update signature matched.
 
 | Asset | Bytes | SHA-256 |
 | --- | ---: | --- |
@@ -62,7 +62,7 @@ For this Mac only, the verified export was admitted after installation-marker an
 
 ## Other platforms and boundaries
 
-- Android 1.0.122 published: [release](https://github.com/cloveric/tarobot/releases/tag/android-tarobot-v1.0.122). APK signer, package/version, Firebase configuration, final icons and frontend bytes verified; all published files downloaded and hashed. 45 native unit tests and release lint passed (15 warnings, zero errors). Physical phone acceptance is separate.
+- Android 1.0.122 published: [release](https://github.com/swapxss/tarobot/releases/tag/android-tarobot-v1.0.122). APK signer, package/version, Firebase configuration, final icons and frontend bytes verified; all published files downloaded and hashed. 45 native unit tests and release lint passed (15 warnings, zero errors). Physical phone acceptance is separate.
 - iOS 1.0.122 (1) uploaded, Apple processing VALID, existing internal TestFlight group has the build and IN_BETA_TESTING is confirmed. Existing testers/group/public store metadata retained; no App Store or external beta submission. Signed App/share extension, profiles, assets and simulator build verified; physical iPhone acceptance is separate.
 - Windows Electron installer was cross-built for inspection; native install/upgrade/update/uninstall and WebView2 data migration remain owner-deferred. No new Windows release is published until that acceptance is available.
 

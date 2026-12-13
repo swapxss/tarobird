@@ -1,7 +1,7 @@
 # TaroBot 1.0.69 / host and CLI 0.1.422
 
-[Mac and Windows release](https://github.com/cloveric/tarobot/releases/tag/v0.1.422-test.1)
-· [Standalone CLI](https://github.com/cloveric/tarobot/releases/tag/cli-v0.1.422)
+[Mac and Windows release](https://github.com/swapxss/tarobot/releases/tag/v0.1.422-test.1)
+· [Standalone CLI](https://github.com/swapxss/tarobot/releases/tag/cli-v0.1.422)
 
 Mac Apple Silicon and Windows x64 bundle the same host 0.1.422 source as the
 standalone CLI. Client wire protocol is **1**; private-network capability is

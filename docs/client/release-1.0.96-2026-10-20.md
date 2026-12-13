@@ -123,7 +123,7 @@ positioning; sealed App bytes and both distribution formats were fully verified.
 | `TaroBot-1.0.96-android.apk` | 36532465 | `c9be59cf3494daff5e130def3c51aa0e585bdacf1c6edfec0504f68e51036d55` |
 | `tarobot-0.1.444.tgz` | 26026471 | `c29aad2fabcd1416fa5fa3b670f5267650f7fd13bb3aa44025921c89902a35b7` |
 
-Published channels: [macos](https://github.com/cloveric/tarobot/releases/tag/macos-v1.0.96), [windows](https://github.com/cloveric/tarobot/releases/tag/windows-v1.0.96), [android](https://github.com/cloveric/tarobot/releases/tag/android-v1.0.96).
+Published channels: [macos](https://github.com/swapxss/tarobot/releases/tag/macos-v1.0.96), [windows](https://github.com/swapxss/tarobot/releases/tag/windows-v1.0.96), [android](https://github.com/swapxss/tarobot/releases/tag/android-v1.0.96).
 
 GitHub Actions read-back: source and secret-scan jobs have zero executed steps
 and were rejected by account billing/spending limits. They are not CI passes;

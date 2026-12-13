@@ -20,7 +20,7 @@
       "kind": "real-plugin-marketplace",
       "officialCatalog": true,
       "installed": [
-        "cloveric.weather",
+        "swapxss.weather",
         "tarobird.calculator",
         "tarobird.drawing-board"
       ],
@@ -73,7 +73,7 @@
       "kind": "real-plugin-marketplace",
       "officialCatalog": true,
       "installed": [
-        "cloveric.weather",
+        "swapxss.weather",
         "tarobird.calculator",
         "tarobird.drawing-board"
       ],
@@ -126,7 +126,7 @@
       "kind": "real-plugin-marketplace",
       "officialCatalog": true,
       "installed": [
-        "cloveric.weather",
+        "swapxss.weather",
         "tarobird.calculator",
         "tarobird.drawing-board"
       ],

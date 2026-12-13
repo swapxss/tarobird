@@ -11,7 +11,7 @@ This development preview packages cross-host Bot tasks and the changes made afte
 - Mac and Windows packages include Node **24.14.0**. The standalone archive requires Node 20.17+; official Node 24 is recommended.
 - CLI is affected: `conversations list`, `messages send`, `messages wait`, recipient grants and revocation use the shared host APIs. Agent Bus commands remain local to one host.
 
-[Download all four artifacts and checksums](https://github.com/cloveric/tarobot/releases/tag/v0.1.431-test.1). The release provides `SHA256SUMS` and a sanitized [verification receipt](evidence/release-1.0.83-2026-10-17.json); archived installer hashes are checked again after downloading from GitHub.
+[Download all four artifacts and checksums](https://github.com/swapxss/tarobot/releases/tag/v0.1.431-test.1). The release provides `SHA256SUMS` and a sanitized [verification receipt](evidence/release-1.0.83-2026-10-17.json); archived installer hashes are checked again after downloading from GitHub.
 
 ## Checks on this release
 
@@ -47,7 +47,7 @@ The isolated Windows build initially produced different relay bundle module labe
 
 Windows verification initially hit reserved PowerShell variable names in its recorder, and a proposed temporary-file cleanup was rejected by local policy. The recorder was corrected and the final read-only checks use process pipes without file cleanup; these harness failures are not counted as product-test passes. Failed fixture directories remain intact.
 
-Cloud [Source checks run 38976390429](https://github.com/cloveric/tarobot/actions/runs/38976390429) did **not start**: GitHub reports failed account payments or a spending limit. Both jobs have no executed steps; local success is not cloud CI success.
+Cloud [Source checks run 38976390429](https://github.com/swapxss/tarobot/actions/runs/38976390429) did **not start**: GitHub reports failed account payments or a spending limit. Both jobs have no executed steps; local success is not cloud CI success.
 
 ## Update notes and remaining scope
 

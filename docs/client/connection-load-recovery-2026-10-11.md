@@ -2,7 +2,7 @@
 
 ## Reproduced defects and changes
 
-The dashboard failure in [the full browser run](https://github.com/cloveric/tarobot/actions/runs/38118627000)
+The dashboard failure in [the full browser run](https://github.com/swapxss/tarobot/actions/runs/38118627000)
 was an aborted HTTP request, not a missing navigation control. The connection
 reopened while the large overview was being read. Two separate sources of
 unnecessary load/loss were investigated without extending the assertions.
@@ -12,14 +12,14 @@ every 350 ms. After a 1.4-second UI stall, its overdue callback could run before
 already queued socket events and abandon a healthy connection, cancelling all
 active HTTP reads. A controlled regression using the actual connection and a
 held authenticated HTTP response failed in both Chromium and WebKit on
-[2468b86](https://github.com/cloveric/tarobot/actions/runs/38120000052): the connection
+[2468b86](https://github.com/swapxss/tarobot/actions/runs/38120000052): the connection
 became offline during the overdue tick.
 
 Liveness now uses monotonic time. When more than two heartbeat ticks have been
 missed, it sends a fresh probe before deciding that the link is lost. Ordinary
 ticks retain their 1.1-second deadline. Retired socket callbacks cannot renew
 the current connection's liveness. The new regression passes in both engines on
-[d2feb34](https://github.com/cloveric/tarobot/actions/runs/38120139844), preserving
+[d2feb34](https://github.com/swapxss/tarobot/actions/runs/38120139844), preserving
 the held response and a single socket. WebKit passed all 32 focused cases;
 Chromium still failed the large dashboard request, so this alone did not close
 the dashboard failure.
@@ -43,7 +43,7 @@ production build also passed.
 
 ## Verification limits
 
-[The follow-up browser run](https://github.com/cloveric/tarobot/actions/runs/38120503976)
+[The follow-up browser run](https://github.com/swapxss/tarobot/actions/runs/38120503976)
 covers the dashboard, route failures, multiple VPS routes, snapshot recovery
 and 5,000-line rendering. All **eight Chromium and seven WebKit cases passed**.
 With 5,000 jobs, the visible task page rendered in 139/151 ms on Chromium

@@ -1,6 +1,6 @@
 # Android, macOS and Windows 1.0.61 — 2026-10-13
 
-[Download all three installers](https://github.com/cloveric/tarobot/releases/tag/v0.1.415-test.3).
+[Download all three installers](https://github.com/swapxss/tarobot/releases/tag/v0.1.415-test.3).
 All clients are version **1.0.61**, built from source `d4f7b32`; the Mac's bundled
 standalone host is **0.1.415**. Subsequent release-checkpoint changes are documentation only.
 

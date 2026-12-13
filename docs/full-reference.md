@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/cloveric/tarocub/blob/main/LICENSE"><img src="https://img.shields.io/github/license/cloveric/tarocub?style=flat-square&color=818cf8" alt="License"></a>
+  <a href="https://github.com/swapxss/tarocub/blob/main/LICENSE"><img src="https://img.shields.io/github/license/swapxss/tarocub?style=flat-square&color=818cf8" alt="License"></a>
   <img src="https://img.shields.io/badge/TypeScript-5.9-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/Node.js-%3E%3D22.12-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js >= 22.12">
   <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-0078D4?style=flat-square&logo=node.js&logoColor=white" alt="Windows | macOS | Linux">
@@ -35,7 +35,7 @@
 
 **TaroCub is not another hosted agent UI.** It runs the real Codex, Claude Code, Kimi Code, DeepSeek Harness, and Antigravity CLIs on your machine, then gives them durable Feishu/Lark and optional Telegram surfaces: access control, file delivery, voice transcription, scheduled tasks, session resume, multi-bot routing, and auditable long-running work.
 
-This project was formerly named `cc-telegram-bridge`. The canonical repository is now `cloveric/tarocub`; GitHub redirects the old URL, and existing state directories plus the `cctb` shorthand remain supported for compatibility.
+This project was formerly named `cc-telegram-bridge`. The canonical repository is now `swapxss/tarocub`; GitHub redirects the old URL, and existing state directories plus the `cctb` shorthand remain supported for compatibility.
 
 The easiest setup path is to clone this repo, open it in Codex, Claude Code, Kimi Code, DeepSeek Harness, or Antigravity, and tell the agent: *"read the README and configure a Feishu/Lark bot for me"*. The bridge is designed to be installed and operated by the same CLI agents it exposes.
 
@@ -391,7 +391,7 @@ native skills/plugins, MCP configuration, and `config.toml` remain in place.
 
 ## Live Web Search MCP: Brave + Tavily
 
-The bridge ships an optional local MCP server with source-traceable web research tools. Codex, Claude Code, and Antigravity use their native MCP/plugin configuration; TaroCub injects the server into Kimi ACP `session/new` and `session/load` while preserving Kimi's native MCP and plugins. DeepSeek uses the standalone `github:cloveric/deepseek-harness-web-search-plugin`: plain Harness gets Search MCP directly from that plugin, while managed TaroCub Hosts validate the marker, package-local entrypoint, and Harness patch registration and use either plugin ownership or the private bridge fallback, never both:
+The bridge ships an optional local MCP server with source-traceable web research tools. Codex, Claude Code, and Antigravity use their native MCP/plugin configuration; TaroCub injects the server into Kimi ACP `session/new` and `session/load` while preserving Kimi's native MCP and plugins. DeepSeek uses the standalone `github:swapxss/deepseek-harness-web-search-plugin`: plain Harness gets Search MCP directly from that plugin, while managed TaroCub Hosts validate the marker, package-local entrypoint, and Harness patch registration and use either plugin ownership or the private bridge fallback, never both:
 
 - `web_search` routes live search through Brave and/or Tavily.
 - `web_extract` uses Tavily Extract to read known HTTP(S) URLs cleanly; other schemes are rejected before a provider call.
@@ -436,7 +436,7 @@ Do not import Claude or Codex native plugins as part of the default bridge setup
 
 Kimi does not need a manual TaroCub Search MCP registration. The bridge injects it into each ACP session and, when direct search environment variables are absent, reads only the known Brave/Tavily keys from Codex MCP environment sections in `CODEX_HOME/config.toml`; explicit process environment values always win and credentials are never copied into Kimi config or logs.
 
-DeepSeek installs the native bundle with `dsh plugin --profile web add github:cloveric/deepseek-harness-web-search-plugin`. TaroCub does not silently install or update it at Host startup. If the capability marker, committed MCP entrypoint, and package-local patch registration are all valid, the plugin owns `mcp-cctb-search`; otherwise TaroCub's managed Host retains its compatibility client. Ordinary Harness has no TaroCub fallback.
+DeepSeek installs the native bundle with `dsh plugin --profile web add github:swapxss/deepseek-harness-web-search-plugin`. TaroCub does not silently install or update it at Host startup. If the capability marker, committed MCP entrypoint, and package-local patch registration are all valid, the plugin owns `mcp-cctb-search`; otherwise TaroCub's managed Host retains its compatibility client. Ordinary Harness has no TaroCub fallback.
 
 Then restart affected bot instances so their native MCP/plugin configuration is reloaded; Kimi receives the injected Search MCP when its next ACP worker starts. In unattended Codex process use, prefer YOLO/full-auto/bypass instances for MCP-heavy turns; plain non-interactive `codex exec` in read-only approval mode can cancel MCP calls instead of running them. More detail: [`docs/search-mcp.md`](./search-mcp.md).
 
@@ -1303,12 +1303,12 @@ All bots can talk to all bots. Simplest config, best for small teams (3-5 bots).
 
 Open your terminal with Codex, Claude Code, Kimi Code, DeepSeek Harness, or Antigravity, and tell it:
 
-> *"Clone https://github.com/cloveric/tarocub and set up a Telegram bot with this token: `<paste your token>`"*
+> *"Clone https://github.com/swapxss/tarocub and set up a Telegram bot with this token: `<paste your token>`"*
 
 Or do it manually:
 
 ```bash
-git clone https://github.com/cloveric/tarocub.git
+git clone https://github.com/swapxss/tarocub.git
 cd tarocub
 npm install
 npm run build

@@ -6,9 +6,9 @@ Source: `9b37b50c36d3518dc6f0871dcdfe6b187e1ddd97`. App 1.0.112 / Host and stand
 
 | Platform | Result | SHA-256 |
 | --- | --- | --- |
-| [macOS arm64](https://github.com/cloveric/tarobot/releases/tag/macos-v1.0.112) | Developer ID signed, App and DMG notarized/stapled, Gatekeeper accepted; published and downloaded again | `9577d59115e46237ff4a93b2fb55cfb55a16999c7b7121c97d24246a7022085c` (DMG) |
-| [Windows x64](https://github.com/cloveric/tarobot/releases/tag/windows-v1.0.112) | NSIS package, embedded frontend, runtime imports, icons and updater signature verified; published/downloaded | `3b47689e37e3a3707966548eaedd3afec81bbd6f33284928b709ce3d7674c9d3` |
-| [Android](https://github.com/cloveric/tarobot/releases/tag/android-v1.0.112) | versionCode 2026102501; release lint/build and 39 unit tests; continuous signer, icons and downloaded bytes verified | `7a060fe377d8dadc22a400cd03d153223ceb0b1a5fd7cbb02c92517244a810cc` |
+| [macOS arm64](https://github.com/swapxss/tarobot/releases/tag/macos-v1.0.112) | Developer ID signed, App and DMG notarized/stapled, Gatekeeper accepted; published and downloaded again | `9577d59115e46237ff4a93b2fb55cfb55a16999c7b7121c97d24246a7022085c` (DMG) |
+| [Windows x64](https://github.com/swapxss/tarobot/releases/tag/windows-v1.0.112) | NSIS package, embedded frontend, runtime imports, icons and updater signature verified; published/downloaded | `3b47689e37e3a3707966548eaedd3afec81bbd6f33284928b709ce3d7674c9d3` |
+| [Android](https://github.com/swapxss/tarobot/releases/tag/android-v1.0.112) | versionCode 2026102501; release lint/build and 39 unit tests; continuous signer, icons and downloaded bytes verified | `7a060fe377d8dadc22a400cd03d153223ceb0b1a5fd7cbb02c92517244a810cc` |
 | iOS TestFlight | 1.0.112 (1), VALID / IN_BETA_TESTING; internal group assigned; Chinese and English notes read back | `7565a489e628c61ed8e2e5a06c6e332b94ce4f8346414f11e10caf41185bae55` (IPA) |
 | Standalone CLI | 0.1.457, one canonical archive shared by all release pipelines | `f405d9d3c704f18d97e84316b05e55afd35ded448eeed6284f67affcce6380b1` |
 

@@ -117,7 +117,7 @@
         "policyCi": {
           "run": 41459574379,
           "conclusion": "success",
-          "url": "https://github.com/cloveric/tarobot/actions/runs/41459574379"
+          "url": "https://github.com/swapxss/tarobot/actions/runs/41459574379"
         }
       },
       "androidBuildAndUnitAndLint": true,
@@ -197,7 +197,7 @@
       "verified": true,
       "tag": "macos-tarobot-v1.0.127",
       "releaseId": 431563160,
-      "releaseUrl": "https://github.com/cloveric/tarobot/releases/tag/macos-tarobot-v1.0.127",
+      "releaseUrl": "https://github.com/swapxss/tarobot/releases/tag/macos-tarobot-v1.0.127",
       "downloadedUpdateSignatureVerified": true,
       "tagMatchesSource": true,
       "at": "2026-11-02T14:42:29.424313+00:00",
@@ -336,7 +336,7 @@
     },
     "android": {
       "tag": "android-tarobot-v1.0.127",
-      "releaseUrl": "https://github.com/cloveric/tarobot/releases/tag/android-tarobot-v1.0.127",
+      "releaseUrl": "https://github.com/swapxss/tarobot/releases/tag/android-tarobot-v1.0.127",
       "commit": "f22db812b0f6c76074d791b78a3bf63f276e4250",
       "tagResolvesToCommit": true,
       "assets": [

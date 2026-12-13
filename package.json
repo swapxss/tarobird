@@ -4,13 +4,13 @@
   "description": "TaroBird: desktop and mobile AI workspace with a self-hosted Hub, multi-engine Bots and optional VPS relay.",
   "private": true,
   "license": "AGPL-3.0-only",
-  "homepage": "https://github.com/cloveric/tarobird#readme",
+  "homepage": "https://github.com/swapxss/tarobird#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/cloveric/tarobird.git"
+    "url": "git+https://github.com/swapxss/tarobird.git"
   },
   "bugs": {
-    "url": "https://github.com/cloveric/tarobird/issues"
+    "url": "https://github.com/swapxss/tarobird/issues"
   },
   "keywords": [
     "codex",

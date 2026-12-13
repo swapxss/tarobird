@@ -188,7 +188,7 @@ describe("Electron update backend", () => {
             authenticated: false,
             public: true,
             noticeOnly: true,
-            releaseUrl: "https://github.com/cloveric/tarobird/releases/latest",
+            releaseUrl: "https://github.com/swapxss/tarobird/releases/latest",
           } as T;
         }
         if (command === "github_update_check") {
@@ -197,7 +197,7 @@ describe("Electron update backend", () => {
             version: "1.10.0",
             body: "Release notes",
             noticeOnly: true,
-            releaseUrl: "https://github.com/cloveric/tarobird/releases/tag/v1.10.0",
+            releaseUrl: "https://github.com/swapxss/tarobird/releases/tag/v1.10.0",
           } as T;
         }
         throw new Error(`unexpected command: ${command}`);
@@ -212,7 +212,7 @@ describe("Electron update backend", () => {
       noticeOnly: true,
       nextVersion: "1.10.0",
       notes: "Release notes",
-      releaseUrl: "https://github.com/cloveric/tarobird/releases/tag/v1.10.0",
+      releaseUrl: "https://github.com/swapxss/tarobird/releases/tag/v1.10.0",
       canBackgroundDownload: false,
       noticePromptVisible: true,
     });

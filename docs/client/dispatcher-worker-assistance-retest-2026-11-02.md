@@ -46,7 +46,7 @@ latency benchmark.
 
 ## CI regression found and corrected
 
-The prior commit's [source CI](https://github.com/cloveric/tarobot/actions/runs/41439463526)
+The prior commit's [source CI](https://github.com/swapxss/tarobot/actions/runs/41439463526)
 finished with 25 failures in two files (`hub-state-backup`, `hub-server`), 7,852
 passing tests and 12 skipped tests across 595 files. Desktop-native and secret
 scanning passed. This was a code regression, **not** a billing/runner issue.

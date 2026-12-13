@@ -1,6 +1,6 @@
 # Android, macOS and Windows 1.0.67 — 2026-10-14
 
-[Download all three installers](https://github.com/cloveric/tarobot/releases/tag/v0.1.418-test.1).
+[Download all three installers](https://github.com/swapxss/tarobot/releases/tag/v0.1.418-test.1).
 
 This release packages the changes since 1.0.66 and the [daily joint audit](audit-2026-10-14.md): native run views across Codex, Claude, Antigravity, Kimi Code and DeepSeek; guided collaboration and task-specific members/order; unified file captions and attachment cards; full-width Bot-mode previews; compact phone defaults and a slimmer composer. It also fixes premature completion notifications, restart recovery, slow detail loading, bounded journal receipts, network join/synchronization races and an invisible collaboration confirmation button.
 

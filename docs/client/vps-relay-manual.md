@@ -624,7 +624,7 @@ The installer adds IPv4 UDP on the shared tunnel port. Open **UDP on that same
 port** in the cloud security group. Viewers keep their HTTPS entry and pairing.
 All qualities share the **UDP boost (experimental)** checkbox, off by default.
 Compatible Host and viewer versions can negotiate UDP at 720p/1080p. 2K and
-Up to 3K require HD UDP on both ends ([#307](https://github.com/cloveric/tarobird/pull/307));
+Up to 3K require HD UDP on both ends ([#307](https://github.com/swapxss/tarobird/pull/307));
 either missing capability or failed UDP leaves H.264 over TCP. Retain existing
 relay settings when adding another host.
 

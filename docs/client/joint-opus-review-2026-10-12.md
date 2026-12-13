@@ -78,7 +78,7 @@ installed-device acceptance.
 - Gitleaks found no secrets in the changed source and documentation. GitHub
   source and optional-Feishu checks for the first PR commit did not start:
   both annotations report account payment or spending-limit problems
-  ([run 38178835954](https://github.com/cloveric/tarobot/actions/runs/38178835954)).
+  ([run 38178835954](https://github.com/swapxss/tarobot/actions/runs/38178835954)).
   Hosted CI remains a separate infrastructure limitation from the passing local gate.
 
 These checks do not establish physical Android/iOS behavior, the currently

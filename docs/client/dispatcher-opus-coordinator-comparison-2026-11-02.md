@@ -99,6 +99,6 @@ Local artifacts:
 Source/build fingerprints were rechecked after all tasks.
 
 Separately, the previous schema-24 backup fix at the tested source revision now
-has successful [source/native CI](https://github.com/cloveric/tarobot/actions/runs/41443364578)
-and [secret scanning](https://github.com/cloveric/tarobot/actions/runs/41443364456).
+has successful [source/native CI](https://github.com/swapxss/tarobot/actions/runs/41443364578)
+and [secret scanning](https://github.com/swapxss/tarobot/actions/runs/41443364456).
 This does not turn this model-selection experiment into installed-App evidence.

@@ -1,6 +1,6 @@
 # 对话工作台：实现与验收（#93）
 
-对应 [issue #93](https://github.com/cloveric/tarobot/issues/93)。工作台属于当前主对话，复用原侧区和主输入框；没有增加项目管理入口、独立 Bot 会话或云端白板服务。本次没有发版、更新已安装 App 或重启生产 Host。
+对应 [issue #93](https://github.com/swapxss/tarobot/issues/93)。工作台属于当前主对话，复用原侧区和主输入框；没有增加项目管理入口、独立 Bot 会话或云端白板服务。本次没有发版、更新已安装 App 或重启生产 Host。
 
 ## 使用与内容边界
 

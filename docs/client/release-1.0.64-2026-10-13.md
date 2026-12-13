@@ -1,6 +1,6 @@
 # Android, macOS and Windows 1.0.64 — 2026-10-13
 
-[Download the three installers](https://github.com/cloveric/tarobot/releases/tag/v0.1.415-test.5).
+[Download the three installers](https://github.com/swapxss/tarobot/releases/tag/v0.1.415-test.5).
 
 The phone inbox and desktop conversation layout now expose **排序** beside
 **新建分组**. Drag the handle or use the arrows, then Save. Unfiled can move too.

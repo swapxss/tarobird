@@ -1,6 +1,6 @@
 # Native build matrix — 2026-10-11
 
-The first manual [client workflow run](https://github.com/cloveric/tarobot/actions/runs/38111428847)
+The first manual [client workflow run](https://github.com/swapxss/tarobot/actions/runs/38111428847)
 used commit `413b686`. Source checks passed separately, but native packaging found
 two prerequisites that the ordinary local workspace had masked:
 
@@ -27,7 +27,7 @@ TypeScript/relay build and seven focused Bot-management/desktop-lifecycle tests
 also passed. No SDK checks, type checks, TLS rules, or runtime permissions were
 disabled. Temporary logs remain in the local `tarobot-ci-20261011` directory.
 
-The corrected [native run](https://github.com/cloveric/tarobot/actions/runs/38111701436)
+The corrected [native run](https://github.com/swapxss/tarobot/actions/runs/38111701436)
 at `7f6f979` compiled the iOS Simulator application for arm64 and x86_64 and passed
 the real Swift share-inbox storage checks. The universal macOS job also passed.
 Its downloaded DMG passed `hdiutil verify`, and a read-only mount confirmed an
@@ -60,7 +60,7 @@ Capacitor JSON conversion throws a checked exception and was inside an unchecked
 emission error boundary. The UI epoch fence is retained. The existing production
 Android transport JVM audit passed using the locally cached JDK; this audit does
 not instantiate the Capacitor plugin. The final
-[Android run](https://github.com/cloveric/tarobot/actions/runs/38112539202) at
+[Android run](https://github.com/swapxss/tarobot/actions/runs/38112539202) at
 `39b1526` passed `assembleDebug`, `testDebugUnitTest`, and `lintDebug` and uploaded
 `android-development-apk`. The downloaded APK passed ZIP integrity checks and
 contains the Android manifest, bytecode, and 309 web asset entries. Its SHA-256 is

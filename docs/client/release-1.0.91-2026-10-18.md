@@ -44,7 +44,7 @@ release revision and include the same shared web client.
 
 ## Verification and distribution
 
-Executable source: [f7d4f5d](https://github.com/cloveric/tarobot/commit/f7d4f5da392f1905c89fa7533ed9ce79ad9565e8).
+Executable source: [f7d4f5d](https://github.com/swapxss/tarobot/commit/f7d4f5da392f1905c89fa7533ed9ce79ad9565e8).
 
 | Surface | Result | Boundary |
 | --- | --- | --- |
@@ -67,11 +67,11 @@ All published assets were downloaded again. Sizes, SHA-256, GitHub digests,
 SHA256SUMS and desktop signatures/manifests match the verified local files.
 [Artifact evidence](evidence/release-1.0.91-2026-10-18.json).
 
-- [Mac and CLI](https://github.com/cloveric/tarobot/releases/tag/macos-v1.0.91)
-- [Windows and CLI](https://github.com/cloveric/tarobot/releases/tag/windows-v1.0.91)
-- [Android](https://github.com/cloveric/tarobot/releases/tag/android-v1.0.91)
+- [Mac and CLI](https://github.com/swapxss/tarobot/releases/tag/macos-v1.0.91)
+- [Windows and CLI](https://github.com/swapxss/tarobot/releases/tag/windows-v1.0.91)
+- [Android](https://github.com/swapxss/tarobot/releases/tag/android-v1.0.91)
 
-GitHub [Source checks](https://github.com/cloveric/tarobot/actions/runs/39087474939)
+GitHub [Source checks](https://github.com/swapxss/tarobot/actions/runs/39087474939)
 executed zero steps because of account billing/spending limits. Local success
 does not represent a successful cloud run. The production OAuth/install UI,
 Android emulator update, other live engines and physical two-host journeys were

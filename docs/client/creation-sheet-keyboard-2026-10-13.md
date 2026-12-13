@@ -60,7 +60,7 @@ Desktop dragging and the shared creation/retry logic are unchanged.
 
 ## Download
 
-[Android 1.0.62](https://github.com/cloveric/tarobot/releases/tag/v0.1.415-test.4),
+[Android 1.0.62](https://github.com/swapxss/tarobot/releases/tag/v0.1.415-test.4),
 package `com.tarocub.client`, versionCode `2026101317`.
 
 `TaroBot-1.0.62-android.apk` SHA-256:

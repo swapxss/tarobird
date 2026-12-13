@@ -1,6 +1,6 @@
 # Group discussion modes
 
-Issue: [#52](https://github.com/cloveric/tarobot/issues/52).
+Issue: [#52](https://github.com/swapxss/tarobot/issues/52).
 
 This change adds modes to existing group conversations and topics. It does not
 create an Agent Bus workspace, change `/ask`, `/fan`, `/chain` or `/verify`, or

@@ -10,7 +10,7 @@ import {
 
 export const OFFICIAL_PLUGIN_CATALOG_SCHEMA_VERSION = 1 as const;
 export const OFFICIAL_PLUGIN_CATALOG_CAPABILITY = "plugins.official-catalog.v1" as const;
-export const OFFICIAL_PLUGIN_REPOSITORY = "cloveric/tarobird-plugins" as const;
+export const OFFICIAL_PLUGIN_REPOSITORY = "swapxss/tarobird-plugins" as const;
 export const OFFICIAL_PLUGIN_CATALOG_TAG = "official-catalog-v1" as const;
 export const OFFICIAL_PLUGIN_CATALOG_ASSET_NAME = "official-catalog.v1.json" as const;
 export const OFFICIAL_PLUGIN_CATALOG_SIGNATURE_ASSET_NAME = "official-catalog.v1.json.sig" as const;

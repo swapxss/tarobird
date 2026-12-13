@@ -6,9 +6,9 @@ Source: `55e96bc6acc93cc33520bad81491e7673a154bc8`. App 1.0.113 / Host and stand
 
 | Platform | Result | SHA-256 |
 | --- | --- | --- |
-| [macOS arm64](https://github.com/cloveric/tarobot/releases/tag/macos-v1.0.113) | Developer ID signed; App and DMG notarized/stapled; Gatekeeper accepted; downloaded again | `071fabcd6826004fbcd887efacf11b950e126d712a504f1677b580975e00cad1` (DMG) |
-| [Windows x64](https://github.com/cloveric/tarobot/releases/tag/windows-v1.0.113) | NSIS extraction, runtime imports, embedded frontend, icons and updater signature verified; downloaded again | `8bcbac25d5d6ecc4d9ffc5b5084b303e7b1c2038c870938ff71015872741e462` |
-| [Android](https://github.com/cloveric/tarobot/releases/tag/android-v1.0.113) | versionCode 2026102601; release lint/build and 39 unit tests; continuous signer, packaged icons and downloaded bytes verified | `7d6ea7782e8b8ab90ffe4026f66349b9834b6a839c3441a14980fbcd679b32b0` |
+| [macOS arm64](https://github.com/swapxss/tarobot/releases/tag/macos-v1.0.113) | Developer ID signed; App and DMG notarized/stapled; Gatekeeper accepted; downloaded again | `071fabcd6826004fbcd887efacf11b950e126d712a504f1677b580975e00cad1` (DMG) |
+| [Windows x64](https://github.com/swapxss/tarobot/releases/tag/windows-v1.0.113) | NSIS extraction, runtime imports, embedded frontend, icons and updater signature verified; downloaded again | `8bcbac25d5d6ecc4d9ffc5b5084b303e7b1c2038c870938ff71015872741e462` |
+| [Android](https://github.com/swapxss/tarobot/releases/tag/android-v1.0.113) | versionCode 2026102601; release lint/build and 39 unit tests; continuous signer, packaged icons and downloaded bytes verified | `7d6ea7782e8b8ab90ffe4026f66349b9834b6a839c3441a14980fbcd679b32b0` |
 | iOS TestFlight | 1.0.113 (1), VALID / IN_BETA_TESTING; internal group assigned; Chinese and English notes read back | `3d72078cb50e9061108c7dd951ade0fb0d040563150aca55deff2c400fe937ca` (IPA) |
 | Standalone CLI | 0.1.458, one canonical archive shared by the platform pipelines | `7b47422da582c0c195916bfb49492a024c5dd85966630bb87cffc0e862ed596e` |
 

@@ -61,7 +61,7 @@ Harness bundle and self-contained Search MCP runtime. Install its standalone
 repository into the profile used by ordinary Harness and TaroCub:
 
 ```bash
-dsh plugin --profile web add github:cloveric/deepseek-harness-web-search-plugin
+dsh plugin --profile web add github:swapxss/deepseek-harness-web-search-plugin
 ```
 
 The bundle registers bounded web-search guidance and one `mcp-cctb-search`
@@ -69,7 +69,7 @@ client backed by its committed JavaScript bundle. Optional `/tarocub` guidance
 describes companion integration without making TaroCub a prerequisite. It receives
 provider keys only through the child environment and does not create a
 Feishu/Lark app or claim that the separate TaroCub service is configured. The
-legacy `github:cloveric/tarocub#path:deepseek-harness-plugin` source remains
+legacy `github:swapxss/tarocub#path:deepseek-harness-plugin` source remains
 compatible.
 
 For TaroCub Lark turns, the DeepSeek adapter also injects an engine-only search

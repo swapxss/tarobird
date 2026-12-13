@@ -122,7 +122,7 @@ build and **242 files / 3,853 tests**, with one explicitly skipped test. The
 client production build also passed. Earlier root failures and their fixture
 repairs are described above rather than counted as passing runs.
 
-The [continuity follow-up](https://github.com/cloveric/tarobot/actions/runs/38122013999)
+The [continuity follow-up](https://github.com/swapxss/tarobot/actions/runs/38122013999)
 was dispatched against that same commit for Chromium and macOS WebKit, but
 hosting-account restrictions prevented all six runners from starting. No step
 or test executed; this is neither a passing receipt nor an assertion failure.

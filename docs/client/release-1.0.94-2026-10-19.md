@@ -27,7 +27,7 @@ Desktop update keys are unchanged. Agent Bus routing remains host-local and the
 visual workspace remains desktop-only. Existing CLI commands use the same fixed
 host core; standalone and bundled hosts use the same source revision.
 
-Executable source: [e2f1cb6](https://github.com/cloveric/tarobot/commit/e2f1cb6b0f821f7aa7cfaf26a163a84882820f4d).
+Executable source: [e2f1cb6](https://github.com/swapxss/tarobot/commit/e2f1cb6b0f821f7aa7cfaf26a163a84882820f4d).
 
 ## Verification
 
@@ -50,9 +50,9 @@ Executable source: [e2f1cb6](https://github.com/cloveric/tarobot/commit/e2f1cb6b
 
 [Sanitized evidence and artifact hashes](evidence/release-1.0.94-2026-10-19.json).
 
-- [Mac and CLI](https://github.com/cloveric/tarobot/releases/tag/macos-v1.0.94)
-- [Windows and CLI](https://github.com/cloveric/tarobot/releases/tag/windows-v1.0.94)
-- [Android](https://github.com/cloveric/tarobot/releases/tag/android-v1.0.94)
+- [Mac and CLI](https://github.com/swapxss/tarobot/releases/tag/macos-v1.0.94)
+- [Windows and CLI](https://github.com/swapxss/tarobot/releases/tag/windows-v1.0.94)
+- [Android](https://github.com/swapxss/tarobot/releases/tag/android-v1.0.94)
 
 GitHub Source checks and Secret scanning executed zero steps because account
 billing/spending limits blocked the jobs. The reported passes are local, not

@@ -556,7 +556,7 @@ VPS 公网 IPv4，按 q 取消。首次非交互安装默认走 TCP；如要明�
 部署工具会为共享隧道端口添加 IPv4 UDP 防火墙规则。云安全组也要放行**同一端口的
 UDP 入站**。查看器沿用原 HTTPS 入口和配对。各画质共用默认关闭的
 **UDP 加速（实验性）**复选框。兼容的两端可在 720p/1080p 协商 UDP。2K 和最高 3K
-还要求主机和查看器都支持高清 UDP（[#307](https://github.com/cloveric/tarobird/pull/307)），
+还要求主机和查看器都支持高清 UDP（[#307](https://github.com/swapxss/tarobird/pull/307)），
 能力不足或 UDP 失败时继续使用 H.264/TCP。
 
 共享 VPS 沿用现有服务和升级流程。在中继运行时配置中添加

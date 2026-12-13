@@ -1,6 +1,6 @@
 # TaroBot 1.0.71 / host and CLI 0.1.424
 
-[App release](https://github.com/cloveric/tarobot/releases/tag/v0.1.424-test.1) · [Standalone CLI](https://github.com/cloveric/tarobot/releases/tag/cli-v0.1.424)
+[App release](https://github.com/swapxss/tarobot/releases/tag/v0.1.424-test.1) · [Standalone CLI](https://github.com/swapxss/tarobot/releases/tag/cli-v0.1.424)
 
 TaroBot App 1.0.71 / 主机与独立 CLI 0.1.424（开发预览版）
 
@@ -26,7 +26,7 @@ TaroBot App 1.0.71 / 主机与独立 CLI 0.1.424（开发预览版）
 
 边界：Mac 使用 ad-hoc 签名，未 Apple 公证；Finder 自动排版超时后使用无界面封装。Windows 未签名、交叉编译，真机运行尚未验收。Android 物理手机、iOS、后台推送和其他真实引擎本轮未完整验收；Android 未配置生产 FCM。WebKit 仍有已记录的页面创建环境阻塞。一次历史定位测试初始居中偏移为 43.2px（阈值 40px），独立复测通过，未改断言；仍记录这次布局时序波动。GitHub Actions 因账户付款/额度限制未开始执行，本地通过不代表云端 CI 通过。发布构建与本机生产升级分别验收；无关 Telegram/Lark 服务不在本次操作范围。
 
-[完整发布记录](https://github.com/cloveric/tarobot/blob/main/docs/client/release-1.0.71-2026-10-15.md) · [修复详情](https://github.com/cloveric/tarobot/blob/main/docs/bugfix-review-2026-10-15.md) · [CLI 更新指南](https://github.com/cloveric/tarobot/blob/main/docs/host-cli-update.md)
+[完整发布记录](https://github.com/swapxss/tarobot/blob/main/docs/client/release-1.0.71-2026-10-15.md) · [修复详情](https://github.com/swapxss/tarobot/blob/main/docs/bugfix-review-2026-10-15.md) · [CLI 更新指南](https://github.com/swapxss/tarobot/blob/main/docs/host-cli-update.md)
 
 文件 SHA-256 见附件 SHA256SUMS.txt。
 

@@ -1,6 +1,6 @@
 # PR #105 integration review
 
-PR: <https://github.com/cloveric/tarobot/pull/105>
+PR: <https://github.com/swapxss/tarobot/pull/105>
 
 Reviewed PR head `e8d66e679ca9d566bf78ed6684c79b1aeb053539` against
 `main` at `75334c2fa599f25b3624d1bcdd4813b4544d0fa9`. The change preserves

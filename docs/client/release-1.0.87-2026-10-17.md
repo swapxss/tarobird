@@ -31,10 +31,10 @@ membership **2**, Hub schema **17** (accepted **1–17**). Android version code
 signing certificate. Mac is ad-hoc sealed, without Apple notarization; Windows
 has a pinned-key updater signature, without Authenticode signing.
 
-- [Mac Apple Silicon / CLI](https://github.com/cloveric/tarobot/releases/tag/macos-v1.0.87).
-- [Windows x64 / CLI](https://github.com/cloveric/tarobot/releases/tag/windows-v1.0.87).
-- [Android](https://github.com/cloveric/tarobot/releases/tag/android-v1.0.87).
-- [Executable source 4901caf](https://github.com/cloveric/tarobot/commit/4901cafa17805fde7f683db9ee23c57c2b8892ff).
+- [Mac Apple Silicon / CLI](https://github.com/swapxss/tarobot/releases/tag/macos-v1.0.87).
+- [Windows x64 / CLI](https://github.com/swapxss/tarobot/releases/tag/windows-v1.0.87).
+- [Android](https://github.com/swapxss/tarobot/releases/tag/android-v1.0.87).
+- [Executable source 4901caf](https://github.com/swapxss/tarobot/commit/4901cafa17805fde7f683db9ee23c57c2b8892ff).
 - [Artifact hashes and publication receipt](evidence/release-1.0.87-2026-10-17.json).
 
 | Surface | Verified result | Boundary |
@@ -73,7 +73,7 @@ and passed all checks. Windows extraction initially ran before its installer
 copy finished; it was rerun on the complete file. These build-preparation
 failures were not product fixes.
 
-[GitHub Source checks 39016886250](https://github.com/cloveric/tarobot/actions/runs/39016886250)
+[GitHub Source checks 39016886250](https://github.com/swapxss/tarobot/actions/runs/39016886250)
 never started: GitHub reported failed account payments or a spending limit.
 Local passing checks are not GitHub CI success.
 

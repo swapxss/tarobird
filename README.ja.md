@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/cloveric/tarobird/releases/latest"><b>ダウンロード</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/swapxss/tarobird/releases/latest"><b>ダウンロード</b></a> &nbsp;·&nbsp;
   <a href="https://apps.apple.com/app/tarobird/id6828071641"><b>iOS App Store</b></a> &nbsp;·&nbsp;
   <a href="https://play.google.com/store/apps/details?id=com.tarobot.client"><b>Android · Google Play</b></a> &nbsp;·&nbsp;
   <a href="https://testflight.apple.com/join/ByFWEfFW"><b>iOS TestFlight ベータ</b></a> &nbsp;·&nbsp;
@@ -349,7 +349,7 @@ Team work のワークフローでは、プライベートネットワーク内�
 
 ### 02 · スマートフォンをペアリング
 
-1. スマートフォンに TaroBird をインストールします。**iOS**：[App Store](https://apps.apple.com/app/tarobird/id6828071641) から安定版をダウンロードするか、Apple の TestFlight アプリをインストールして[パブリックベータに参加](https://testflight.apple.com/join/ByFWEfFW)します。App Store での提供状況は国や地域によって異なり、現在、中国本土では配信されていません。**Android**：[Google Play](https://play.google.com/store/apps/details?id=com.tarobot.client) からインストールするか、[Releases](https://github.com/cloveric/tarobird/releases/latest) から APK をダウンロードします。
+1. スマートフォンに TaroBird をインストールします。**iOS**：[App Store](https://apps.apple.com/app/tarobird/id6828071641) から安定版をダウンロードするか、Apple の TestFlight アプリをインストールして[パブリックベータに参加](https://testflight.apple.com/join/ByFWEfFW)します。App Store での提供状況は国や地域によって異なり、現在、中国本土では配信されていません。**Android**：[Google Play](https://play.google.com/store/apps/details?id=com.tarobot.client) からインストールするか、[Releases](https://github.com/swapxss/tarobird/releases/latest) から APK をダウンロードします。
 2. コンピュータで **設定 → ネットワークと接続 → デバイスを追加** を開き、[接続方法](#connection-options)を選んで QR コードを生成します。初回はホストが一時的に再起動するため、実行中のタスクが終わってから行ってください。
 3. スマートフォンで TaroBird を開き、**接続 QR コードをスキャン** をタップします。**QR 画像を読み込む** や **接続情報を貼り付け** も使えます。
 4. スマートフォンに **8 桁のペアリングコード** が表示されます（有効期限は 5 分）。コンピュータでこのコードを入力して **ペアリングを承認** をクリックすると、スマートフォンで自動的にチャットが開きます。
@@ -448,7 +448,7 @@ Dot や Grok のようにコマンドを実行できるアシスタントも、C
 | :--- | :--- |
 | [詳細](docs/details.md) | 機能、エンジンと権限、プライベートネットワーク、クロスホストタスク、CLI、プロンプトキュー、分離と共有、アーキテクチャ、データの送信先、アップデート、ソースからのビルド、プロジェクトの状況、名称と互換性 |
 | [ドキュメント索引](docs/README.en.md) | すべての設計・セットアップ・検証ドキュメント |
-| [Releases](https://github.com/cloveric/tarobird/releases/latest) | インストーラーとリリースノート |
+| [Releases](https://github.com/swapxss/tarobird/releases/latest) | インストーラーとリリースノート |
 
 ## よくある質問
 
@@ -490,7 +490,7 @@ TaroBird は、AI エージェントのためのオープンソース・セル�
 <details>
 <summary><b>どのプラットフォームに対応していますか？</b></summary>
 
-デスクトップ App は macOS（Apple シリコン）、Windows（x64）、Linux（x64/arm64、フェーズ 1：汎用 `tar.gz`、`AppImage`、署名キー不要のソースビルドに対応。GNOME Keyring または KWallet の Secret Service が必要で、アップデートは通知のみ＋ディストリビューション向け無効化スイッチ付き、X11 リモート画面ホストに対応。詳細は [Linux デスクトップガイド](docs/linux-desktop.ja.md)）に対応しています。iOS は App Store（現在、中国本土では未配信）と TestFlight のパブリックベータで提供しています。Android は [Google Play](https://play.google.com/store/apps/details?id=com.tarobot.client) で配信しています。[Releases](https://github.com/cloveric/tarobird/releases/latest) から APK として入手できます。ヘッドレスの TaroBird CLI は Linux（systemd ユーザーサービス対応）を含むコンピュータやサーバーでホストを実行でき、ペアリング済みのブラウザからはホストの [Web クライアント](docs/client/web-client.md)を使えます。
+デスクトップ App は macOS（Apple シリコン）、Windows（x64）、Linux（x64/arm64、フェーズ 1：汎用 `tar.gz`、`AppImage`、署名キー不要のソースビルドに対応。GNOME Keyring または KWallet の Secret Service が必要で、アップデートは通知のみ＋ディストリビューション向け無効化スイッチ付き、X11 リモート画面ホストに対応。詳細は [Linux デスクトップガイド](docs/linux-desktop.ja.md)）に対応しています。iOS は App Store（現在、中国本土では未配信）と TestFlight のパブリックベータで提供しています。Android は [Google Play](https://play.google.com/store/apps/details?id=com.tarobot.client) で配信しています。[Releases](https://github.com/swapxss/tarobird/releases/latest) から APK として入手できます。ヘッドレスの TaroBird CLI は Linux（systemd ユーザーサービス対応）を含むコンピュータやサーバーでホストを実行でき、ペアリング済みのブラウザからはホストの [Web クライアント](docs/client/web-client.md)を使えます。
 
 </details>
 
@@ -542,6 +542,6 @@ Workbench のプレゼンテーションに [Open Artifact](https://github.com/J
 
 ## ライセンス
 
-Copyright (c) 2026 Cloveric. TaroBird は
+Copyright (c) 2026 Swapxss. TaroBird は
 [GNU Affero General Public License v3.0 only（AGPL-3.0-only）](LICENSE) の下でライセンスされています。
 [ライセンスの適用範囲とサードパーティの表記](LICENSING.md)をご覧ください。

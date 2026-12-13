@@ -6,7 +6,7 @@ Hub had no sender configuration. Android 1.0.85 now packages the existing
 `tarobot-notifications` project's configuration for `com.tarocub.client`.
 The original Android signer is retained; upgrade in place without uninstalling.
 
-[APK, matching CLI and checksums](https://github.com/cloveric/tarobot/releases/tag/android-v1.0.85)
+[APK, matching CLI and checksums](https://github.com/swapxss/tarobot/releases/tag/android-v1.0.85)
 are separate from the [Mac release](release-1.0.85-2026-10-17.md). Executable source
 remains `de9f454768802e97ba67a40a6d1e51312c8bc8ab`; this checkpoint changes test
 navigation and documentation, not application behavior. Android versionCode is

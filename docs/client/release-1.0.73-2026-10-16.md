@@ -1,6 +1,6 @@
 # TaroBot 1.0.73 / host and CLI 0.1.425
 
-[App Release](https://github.com/cloveric/tarobot/releases/tag/v0.1.425-test.1) · [CLI Release](https://github.com/cloveric/tarobot/releases/tag/cli-v0.1.425)
+[App Release](https://github.com/swapxss/tarobot/releases/tag/v0.1.425-test.1) · [CLI Release](https://github.com/swapxss/tarobot/releases/tag/cli-v0.1.425)
 
 TaroBot App **1.0.73** / 主机与独立 CLI **0.1.425**（开发预览版）。
 
@@ -22,13 +22,13 @@ TaroBot App **1.0.73** / 主机与独立 CLI **0.1.425**（开发预览版）。
 - 最终 Mac DMG 只读挂载后，深度严格签名、版本、图标及 4,894 个主机文件检查通过；安装包内 Node 完成认证配对、Bot 创建、模拟引擎回复和重启保留检查。
 - Windows 安装包解包检查通过，4,895 个主机文件匹配，12 个 npm 符号链接以相同字节实体化。桌面程序、Node、启动器和原生插件均为 Windows x64。两个桌面包分别有 751 个共享运行代码/客户端/辅助文件与 CLI 完全相同。
 
-版本与升级：可执行源码 **53697911e447a344deba349ae23aacf45021b3d8**；App 1.0.73，host/CLI 0.1.425；协议 1，private-network.v2，Hub schema 读取 1–15、写入 15。CLI 下载后可用 `npm install -g ./tarobot-0.1.425.tgz` 安装，需要官方 Node 20.17+（建议 Node 24）；已有冻结后台服务仍需按 [CLI 更新指南](https://github.com/cloveric/tarobot/blob/main/docs/host-cli-update.md)执行升级，安装新命令不会自动切换后台版本。未向 npm 公共仓库发布。
+版本与升级：可执行源码 **53697911e447a344deba349ae23aacf45021b3d8**；App 1.0.73，host/CLI 0.1.425；协议 1，private-network.v2，Hub schema 读取 1–15、写入 15。CLI 下载后可用 `npm install -g ./tarobot-0.1.425.tgz` 安装，需要官方 Node 20.17+（建议 Node 24）；已有冻结后台服务仍需按 [CLI 更新指南](https://github.com/swapxss/tarobot/blob/main/docs/host-cli-update.md)执行升级，安装新命令不会自动切换后台版本。未向 npm 公共仓库发布。
 
 验证期间的问题已保留记录：首次使用 Homebrew Node 被冻结运行时的外部依赖保护拒绝；改用官方 Node。原生构建并发时出现运行时探测/测试超时，相关 104 项重跑及最终完整测试均通过。首次真实 worker 验收与重建共用了输出目录，造成临时文件缺失；改为隔离构建目录后重新通过。Windows 的依赖链接路径导致 relay bundle 字节不同，最终封装复用与 Mac/CLI 同一份已验证的共享代码，并重新通过逐文件核对。没有把这些失败计为首次通过。
 
 边界：Mac 使用 ad-hoc 签名，未 Apple 公证；Windows 未签名、交叉编译，尚未在 Windows 真机运行。Android 物理手机、iOS 和生产后台推送本轮未验收。GitHub Actions 因账户付款/额度限制未开始执行，本地通过不等于云端 CI 通过。Gemini Argon High 全项目审计受额度限制未完成；本次采用的是经主审与 Opus 复核确认的修复，不宣称全项目无缺陷。本次发布没有替换或重启生产主机，也没有操作无关的 Telegram/Lark 服务。
 
-[审计记录](https://github.com/cloveric/tarobot/blob/main/docs/gemini-opus-audit-2026-10-16.md) · [发布检查记录](https://github.com/cloveric/tarobot/blob/main/docs/client/release-1.0.73-2026-10-16.md)
+[审计记录](https://github.com/swapxss/tarobot/blob/main/docs/gemini-opus-audit-2026-10-16.md) · [发布检查记录](https://github.com/swapxss/tarobot/blob/main/docs/client/release-1.0.73-2026-10-16.md)
 
 文件 SHA-256 见附件 `SHA256SUMS.txt`。仓库为私有仓库，下载需要有权限的 GitHub 账号。
 

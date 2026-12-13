@@ -1,6 +1,6 @@
 # Markdown 阅读预览
 
-**重点内容**和[项目链接](https://github.com/cloveric/tarobot)。
+**重点内容**和[项目链接](https://github.com/swapxss/tarobot)。
 
 - 第一个要点
 - 第二个要点

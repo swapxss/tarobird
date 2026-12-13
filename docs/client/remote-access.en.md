@@ -24,7 +24,7 @@ also replace the placeholders in the full prompt below and give it to the Agent:
 
 ```text
 Configure TaroBird remote phone access through my VPS to my existing computer.
-Repository: https://github.com/cloveric/tarobird
+Repository: https://github.com/swapxss/tarobird
 Bot host OS and app/source path: <fill in>
 Existing Hub state directory: <path, or inspect the running host to find it>
 VPS SSH alias and local private-key path: <paths only; never paste key contents>

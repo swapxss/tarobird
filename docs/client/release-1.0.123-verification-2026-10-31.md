@@ -22,7 +22,7 @@ Design's original project materials are MIT-licensed; its LICENSE/NOTICE explici
 
 ## Mac and CLI publication
 
-[Mac 1.0.123 release](https://github.com/cloveric/tarobot/releases/tag/macos-tarobot-v1.0.123). All six uploaded assets were downloaded again; file sizes/SHA-256, tag/source and update signature matched.
+[Mac 1.0.123 release](https://github.com/swapxss/tarobot/releases/tag/macos-tarobot-v1.0.123). All six uploaded assets were downloaded again; file sizes/SHA-256, tag/source and update signature matched.
 
 | Asset | Bytes | SHA-256 |
 | --- | ---: | --- |
@@ -39,7 +39,7 @@ The installed baseline is already Electron 1.0.122. Its designated signing requi
 
 ## Other platforms
 
-- [Android 1.0.123](https://github.com/cloveric/tarobot/releases/tag/android-tarobot-v1.0.123) is published, and all three assets were downloaded/hash checked. APK: 60799046 bytes, SHA-256 `76d811904d356435094db54e8864b3ab5a0fca57c32faed8e28aa146632db604`. Package/version, existing signer, non-debuggable release, Firebase, icons and final frontend bytes match. Native unit checks **45**, lint **0 errors / 15 warnings**. Physical phone installation is unverified.
+- [Android 1.0.123](https://github.com/swapxss/tarobot/releases/tag/android-tarobot-v1.0.123) is published, and all three assets were downloaded/hash checked. APK: 60799046 bytes, SHA-256 `76d811904d356435094db54e8864b3ab5a0fca57c32faed8e28aa146632db604`. Package/version, existing signer, non-debuggable release, Firebase, icons and final frontend bytes match. Native unit checks **45**, lint **0 errors / 15 warnings**. Physical phone installation is unverified.
 - iOS **1.0.123 (1)**: signed App/share extension and profiles, simulator build, final icons and bundled frontend verified. Upload processed **VALID**, assigned to the existing internal group, and read back **IN_BETA_TESTING**. Chinese/English What to Test matched. Existing Test Information, review details, group settings and public store metadata are preserved. No external beta/App Store review submission or physical iPhone acceptance.
 - Windows installer built and extracted: renderer/source, icons and **23 native binaries** checked; SHA-256 `2f8d1a55d294b56f2438fbf551cd48c0b6ed580596a4de2e13c61618c994a79b`. Full native install/upgrade/update/uninstall and migration acceptance remain owner-deferred; **Windows 1.0.123 is not published**.
 

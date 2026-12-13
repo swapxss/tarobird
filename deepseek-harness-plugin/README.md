@@ -1,13 +1,13 @@
 # DeepSeek Harness Web Search Plugin
 
-[![CI](https://github.com/cloveric/deepseek-harness-web-search-plugin/actions/workflows/ci.yml/badge.svg)](https://github.com/cloveric/deepseek-harness-web-search-plugin/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/cloveric/deepseek-harness-web-search-plugin)](https://github.com/cloveric/deepseek-harness-web-search-plugin/releases)
+[![CI](https://github.com/swapxss/deepseek-harness-web-search-plugin/actions/workflows/ci.yml/badge.svg)](https://github.com/swapxss/deepseek-harness-web-search-plugin/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/swapxss/deepseek-harness-web-search-plugin)](https://github.com/swapxss/deepseek-harness-web-search-plugin/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0f766e.svg)](./LICENSE)
 [![DeepSeek Harness](https://img.shields.io/badge/DeepSeek%20Harness-native%20plugin-f97316.svg)](https://github.com/topics/dsh-plugin)
 
 **Source-traceable Brave + Tavily live web search and URL extraction, packaged as a native DeepSeek Harness plugin.**
 
-[简体中文](./README.zh-CN.md) · [TaroCub](https://github.com/cloveric/tarocub) · [Security](./SECURITY.md) · [Releases](https://github.com/cloveric/deepseek-harness-web-search-plugin/releases)
+[简体中文](./README.zh-CN.md) · [TaroCub](https://github.com/swapxss/tarocub) · [Security](./SECURITY.md) · [Releases](https://github.com/swapxss/deepseek-harness-web-search-plugin/releases)
 
 This plugin installs one native Harness bundle into the `web` profile. It adds:
 
@@ -57,7 +57,7 @@ Prerequisites:
 - at least one Brave or Tavily key for provider-backed tools.
 
 ```bash
-dsh plugin --profile web add github:cloveric/deepseek-harness-web-search-plugin
+dsh plugin --profile web add github:swapxss/deepseek-harness-web-search-plugin
 ```
 
 Restart Harness after installation. Installing the plugin does not configure provider credentials, create a Feishu/Lark app, or start TaroCub.
@@ -106,7 +106,7 @@ Restart Harness after either operation and re-run `dsh --profile web --dump-conf
 
 ## TaroCub Integration
 
-[TaroCub](https://github.com/cloveric/tarocub) is a separate Feishu/Lark-first local agent gateway. Its managed DeepSeek Hosts link the same `web` profile.
+[TaroCub](https://github.com/swapxss/tarocub) is a separate Feishu/Lark-first local agent gateway. Its managed DeepSeek Hosts link the same `web` profile.
 
 - With the current plugin, TaroCub validates the package capability marker, bundled entrypoint, and Harness patch registration before letting the plugin own `mcp-cctb-search`.
 - Existing `tarocub-deepseek-harness-plugin` installations remain recognized by TaroCub during migration.
@@ -122,7 +122,7 @@ The project was renamed from `tarocub-deepseek-harness-plugin` to make its web-s
 
 ```bash
 dsh plugin --profile web remove tarocub-deepseek-harness-plugin
-dsh plugin --profile web add github:cloveric/deepseek-harness-web-search-plugin
+dsh plugin --profile web add github:swapxss/deepseek-harness-web-search-plugin
 dsh --profile web --dump-config | grep -c "id: mcp-cctb-search"
 ```
 
@@ -131,7 +131,7 @@ Restart Harness after migration. The final count must be `1`.
 The canonical source also remains installable from TaroCub's plugin subdirectory:
 
 ```bash
-dsh plugin --profile web add "github:cloveric/tarocub#path:deepseek-harness-plugin"
+dsh plugin --profile web add "github:swapxss/tarocub#path:deepseek-harness-plugin"
 ```
 
 ## Troubleshooting
@@ -156,7 +156,7 @@ npm ci
 npm run verify
 ```
 
-Canonical development happens in `deepseek-harness-plugin/` inside [TaroCub](https://github.com/cloveric/tarocub), then is published to this repository with `git subtree`. See [CONTRIBUTING.md](./CONTRIBUTING.md).
+Canonical development happens in `deepseek-harness-plugin/` inside [TaroCub](https://github.com/swapxss/tarocub), then is published to this repository with `git subtree`. See [CONTRIBUTING.md](./CONTRIBUTING.md).
 
 ## License
 

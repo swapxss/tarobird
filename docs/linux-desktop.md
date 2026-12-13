@@ -22,7 +22,7 @@ Per-distro packages (`.deb`, `.rpm`, AUR, Flatpak) are not produced directly; di
 ### Commands
 
 ```sh
-git clone https://github.com/cloveric/tarobird.git
+git clone https://github.com/swapxss/tarobird.git
 cd tarobird
 npm ci
 npm ci --prefix client

@@ -66,6 +66,6 @@ System installer (historical image omitted from this clean snapshot) ·
 
 APK SHA-256: `e1b4926ec90c88d012bf65c91d343d184d0d74cf8005f44eacf19396b6d5abe0`.
 
-[Published Android release](https://github.com/cloveric/tarobot/releases/tag/android-v1.0.72):
+[Published Android release](https://github.com/swapxss/tarobot/releases/tag/android-v1.0.72):
 APK and SHA256SUMS uploaded, downloaded through the authenticated GitHub asset
 API and verified against the local originals. [Publication receipt](evidence/android-open-1.0.72/published.json).

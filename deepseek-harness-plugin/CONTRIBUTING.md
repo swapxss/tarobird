@@ -1,6 +1,6 @@
 # Contributing
 
-The canonical source lives under `deepseek-harness-plugin/` in [`cloveric/tarocub`](https://github.com/cloveric/tarocub). The standalone repository is a read-only publication target produced with `git subtree`; submit code changes to TaroCub unless a maintainer explicitly requests otherwise.
+The canonical source lives under `deepseek-harness-plugin/` in [`swapxss/tarocub`](https://github.com/swapxss/tarocub). The standalone repository is a read-only publication target produced with `git subtree`; submit code changes to TaroCub unless a maintainer explicitly requests otherwise.
 
 ## Local Verification
 

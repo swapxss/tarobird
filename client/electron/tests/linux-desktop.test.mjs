@@ -340,8 +340,8 @@ test('LinuxNoticeUpdater notifies with release link, never self-replaces, and re
     'linux-updates': {
       mode: 'notice-only',
       disabled: false,
-      repository: 'cloveric/tarobird',
-      releasesUrl: 'https://github.com/cloveric/tarobird/releases/latest',
+      repository: 'swapxss/tarobird',
+      releasesUrl: 'https://github.com/swapxss/tarobird/releases/latest',
     },
   }));
 
@@ -352,7 +352,7 @@ test('LinuxNoticeUpdater notifies with release link, never self-replaces, and re
   const requests = [];
   let releasePayload = {
     tag_name: 'v1.10.0',
-    html_url: 'https://github.com/cloveric/tarobird/releases/tag/v1.10.0',
+    html_url: 'https://github.com/swapxss/tarobird/releases/tag/v1.10.0',
     body: 'Linux Phase 1 release notes',
     draft: false,
     prerelease: false,
@@ -380,7 +380,7 @@ test('LinuxNoticeUpdater notifies with release link, never self-replaces, and re
     authenticated: false,
     public: true,
     noticeOnly: true,
-    releaseUrl: 'https://github.com/cloveric/tarobird/releases/latest',
+    releaseUrl: 'https://github.com/swapxss/tarobird/releases/latest',
   });
 
   const offer = await service.request('github_update_check', {});
@@ -389,9 +389,9 @@ test('LinuxNoticeUpdater notifies with release link, never self-replaces, and re
     version: '1.10.0',
     body: 'Linux Phase 1 release notes',
     noticeOnly: true,
-    releaseUrl: 'https://github.com/cloveric/tarobird/releases/tag/v1.10.0',
+    releaseUrl: 'https://github.com/swapxss/tarobird/releases/tag/v1.10.0',
   });
-  assert.equal(requests[0].url, 'https://api.github.com/repos/cloveric/tarobird/releases/latest');
+  assert.equal(requests[0].url, 'https://api.github.com/repos/swapxss/tarobird/releases/latest');
   assert.equal(requests[0].init.redirect, 'error');
 
   // Never attempts download or in-App self-replace.
@@ -404,7 +404,7 @@ test('LinuxNoticeUpdater notifies with release link, never self-replaces, and re
   // Untrusted html_url is clamped to the repository's official releases page.
   releasePayload = { tag_name: 'v1.11.0', html_url: 'https://evil.example/download', draft: false, prerelease: false };
   const clamped = await service.request('github_update_check', {});
-  assert.equal(clamped.releaseUrl, 'https://github.com/cloveric/tarobird/releases/latest');
+  assert.equal(clamped.releaseUrl, 'https://github.com/swapxss/tarobird/releases/latest');
 
   // Same or older version, draft, or prerelease reports no update.
   for (const ignored of [

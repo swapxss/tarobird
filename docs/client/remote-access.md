@@ -26,7 +26,7 @@ Hub 会得到另一台独立主机，不会自动出现电脑上的 Bot 或历�
 ```text
 请为 TaroBird 配置手机通过 VPS 连接现有电脑主机的线路，并实际验证连通。
 
-仓库：https://github.com/cloveric/tarobird
+仓库：https://github.com/swapxss/tarobird
 运行 Bot 的电脑系统：<macOS / Linux / Windows>
 TaroBird 安装位置或源码目录：<路径>
 现有 Hub 状态目录：<路径；不确定时请先从正在运行的主机确认>

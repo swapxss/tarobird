@@ -178,9 +178,9 @@ The final CLI archive passes clean/extracted installation and an actual
 0.1.444-to-0.1.445 upgrade preserving Host/controller/network/workspace identity.
 Real Codex App-protocol acceptance passes all six checks on this exact archive.
 
-GitHub confirms all ten PRs merged. The [Mac](https://github.com/cloveric/tarobot/releases/tag/macos-v1.0.97),
-[Windows](https://github.com/cloveric/tarobot/releases/tag/windows-v1.0.97) and
-[Android](https://github.com/cloveric/tarobot/releases/tag/android-v1.0.97)
+GitHub confirms all ten PRs merged. The [Mac](https://github.com/swapxss/tarobot/releases/tag/macos-v1.0.97),
+[Windows](https://github.com/swapxss/tarobot/releases/tag/windows-v1.0.97) and
+[Android](https://github.com/swapxss/tarobot/releases/tag/android-v1.0.97)
 releases are published, and all three tags resolve to the frozen source commit.
 Every published asset was downloaded and matched against its local bytes,
 GitHub digest and attached SHA256SUMS. Both desktop manifests, pinned updater

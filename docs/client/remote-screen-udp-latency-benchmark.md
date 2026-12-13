@@ -1,8 +1,8 @@
 # Remote Screen UDP Latency Diagnosis, Fixes, and Benchmark (#360)
 
-This document records the measured bottlenecks, implemented optimizations, security invariants, and same-config before/after benchmarks for [Issue #360](https://github.com/cloveric/tarobird/issues/360) (*Remote screen UDP remains laggy: fix forced software VP8, per-frame canvas copies, bitrate/playout bottlenecks, and TCP-only input*).
+This document records the measured bottlenecks, implemented optimizations, security invariants, and same-config before/after benchmarks for [Issue #360](https://github.com/swapxss/tarobird/issues/360) (*Remote screen UDP remains laggy: fix forced software VP8, per-frame canvas copies, bitrate/playout bottlenecks, and TCP-only input*).
 
-It builds on and is stacked cleanly on top of [Issue #80](https://github.com/cloveric/tarobird/issues/80) (PR #368, `feat/80-remote-screen-tcp-adaptive-and-relay-udp`, TCP adaptive resolution and keyframe recovery), leaving `#80`'s TCP fallback path and keyframe recovery intact.
+It builds on and is stacked cleanly on top of [Issue #80](https://github.com/swapxss/tarobird/issues/80) (PR #368, `feat/80-remote-screen-tcp-adaptive-and-relay-udp`, TCP adaptive resolution and keyframe recovery), leaving `#80`'s TCP fallback path and keyframe recovery intact.
 
 ## 1. Root Causes Confirmed via Live Electron 45.3.0 / Chromium Probes
 
